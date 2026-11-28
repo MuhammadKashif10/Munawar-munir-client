@@ -902,6 +902,33 @@ The client confirmed **garden waste removal** and **cardboard box removal** as s
 | barber chair disposal dubai | 🟡 Good | Commercial | `/blog/salon-chair-and-massage-table-disposal-dubai` | Live (secondary) |
 | massage table removal dubai | ⚪ Long-tail | Commercial | `/blog/salon-chair-and-massage-table-disposal-dubai` | Live (secondary) |
 
+### Office partitions, cubicles & glass screens (added 28 November 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| office partition disposal dubai | 🟢 Strong | Info → commercial | `/blog/office-partition-and-cubicle-removal-dubai` | Live (primary) |
+| office cubicle removal dubai | 🟢 Strong | Commercial | `/blog/office-partition-and-cubicle-removal-dubai` | Live (secondary) |
+| glass office partition removal dubai | 🟡 Good | Commercial | `/blog/office-partition-and-cubicle-removal-dubai` | Live (secondary) |
+| acoustic desk screen disposal dubai | ⚪ Long-tail | Commercial | `/blog/office-partition-and-cubicle-removal-dubai` | Live (secondary) |
+
+### Built-in wardrobes, fitted closets & sliding doors (added 28 November 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| built in wardrobe removal dubai | 🟢 Strong | Info → commercial | `/blog/built-in-wardrobe-and-closet-removal-dubai` | Live (primary) |
+| fitted wardrobe disposal dubai | 🟢 Strong | Commercial | `/blog/built-in-wardrobe-and-closet-removal-dubai` | Live (secondary) |
+| walk in closet removal dubai | 🟡 Good | Commercial | `/blog/built-in-wardrobe-and-closet-removal-dubai` | Live (secondary) |
+| sliding mirror wardrobe disposal dubai | ⚪ Long-tail | Commercial | `/blog/built-in-wardrobe-and-closet-removal-dubai` | Live (secondary) |
+
+### Commercial fridges, display chillers & beverage coolers (added 28 November 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| commercial fridge disposal dubai | 🟢 Strong | Info → commercial | `/blog/commercial-fridge-and-display-chiller-disposal-dubai` | Live (primary) |
+| display chiller removal dubai | 🟢 Strong | Commercial | `/blog/commercial-fridge-and-display-chiller-disposal-dubai` | Live (secondary) |
+| glass door fridge disposal dubai | 🟡 Good | Commercial | `/blog/commercial-fridge-and-display-chiller-disposal-dubai` | Live (secondary) |
+| restaurant fridge removal dubai | ⚪ Long-tail | Commercial | `/blog/commercial-fridge-and-display-chiller-disposal-dubai` | Live (secondary) |
+
 ---
 
 ## 3. What to build next (in order)

@@ -223,6 +223,9 @@ Published ✅ · Planned 🟡 (ordered by priority). Each post links to the serv
 | 101 | kitchen island disposal dubai | Kitchen Island Disposal in Dubai: Butcher Blocks & Counters | Info → commercial | furniture-removal, dining-table-chair-removal | ✅ |
 | 102 | banquet table disposal dubai | Banquet Table Disposal in Dubai: Event & Folding Chairs | Info → commercial | office-furniture-removal, villa-furniture-clearance | ✅ |
 | 103 | salon chair disposal dubai | Salon Chair Disposal in Dubai: Barber & Spa Bed Removal | Info → commercial | office-furniture-removal, furniture-removal | ✅ |
+| 104 | office partition disposal dubai | Office Partition Disposal in Dubai: Cubicles & Glass Panels | Info → commercial | office-furniture-removal, junk-removal | ✅ |
+| 105 | built in wardrobe removal dubai | Built-In Wardrobe Removal in Dubai: Fitted Closets & Doors | Info → commercial | wardrobe-cabinet-removal, furniture-removal | ✅ |
+| 106 | commercial fridge disposal dubai | Commercial Fridge Disposal in Dubai: Display Chillers & Coolers | Info → commercial | appliance-removal, office-furniture-removal | ✅ |
 
 **Data update (7 Oct 2026):** Google Autocomplete shows the "free" + "municipality" searches are the single biggest cluster (20 of the top 100 keywords) — post 7 is the top priority. All articles are now **2,000+ words** with key takeaways and FAQs.
 
