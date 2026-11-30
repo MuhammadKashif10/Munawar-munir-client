@@ -107,6 +107,9 @@ import salonChairDisposal from "./posts/salon-chair-and-massage-table-disposal-d
 import officePartitionRemoval from "./posts/office-partition-and-cubicle-removal-dubai";
 import builtInWardrobeRemoval from "./posts/built-in-wardrobe-and-closet-removal-dubai";
 import commercialFridgeDisposal from "./posts/commercial-fridge-and-display-chiller-disposal-dubai";
+import storageUnitClearance from "./posts/storage-unit-clearance-dubai";
+import restaurantFurnitureDisposal from "./posts/restaurant-and-cafe-furniture-disposal-dubai";
+import warehouseShelvingRemoval from "./posts/warehouse-shelving-and-pallet-racking-removal-dubai";
 
 export type Block =
   | { h2: string }
@@ -252,6 +255,9 @@ export const allPosts: Post[] = [
   officePartitionRemoval,
   builtInWardrobeRemoval,
   commercialFridgeDisposal,
+  storageUnitClearance,
+  restaurantFurnitureDisposal,
+  warehouseShelvingRemoval,
 ];
 
 /** "YYYY-MM-DD" for `now` in Dubai time. */

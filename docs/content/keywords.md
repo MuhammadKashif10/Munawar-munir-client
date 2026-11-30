@@ -226,6 +226,9 @@ Published ✅ · Planned 🟡 (ordered by priority). Each post links to the serv
 | 104 | office partition disposal dubai | Office Partition Disposal in Dubai: Cubicles & Glass Panels | Info → commercial | office-furniture-removal, junk-removal | ✅ |
 | 105 | built in wardrobe removal dubai | Built-In Wardrobe Removal in Dubai: Fitted Closets & Doors | Info → commercial | wardrobe-cabinet-removal, furniture-removal | ✅ |
 | 106 | commercial fridge disposal dubai | Commercial Fridge Disposal in Dubai: Display Chillers & Coolers | Info → commercial | appliance-removal, office-furniture-removal | ✅ |
+| 107 | storage unit clearance dubai | Storage Unit Clearance in Dubai: Self-Storage & Box Removal | Info → commercial | junk-removal, furniture-removal | ✅ |
+| 108 | restaurant furniture disposal dubai | Restaurant & Café Furniture Disposal in Dubai: Refit Guide | Info → commercial | office-furniture-removal, dining-table-chair-removal | ✅ |
+| 109 | warehouse shelving removal dubai | Warehouse Shelving & Pallet Racking Removal in Dubai | Info → commercial | office-furniture-removal, junk-removal | ✅ |
 
 **Data update (7 Oct 2026):** Google Autocomplete shows the "free" + "municipality" searches are the single biggest cluster (20 of the top 100 keywords) — post 7 is the top priority. All articles are now **2,000+ words** with key takeaways and FAQs.
 

@@ -929,6 +929,33 @@ The client confirmed **garden waste removal** and **cardboard box removal** as s
 | glass door fridge disposal dubai | 🟡 Good | Commercial | `/blog/commercial-fridge-and-display-chiller-disposal-dubai` | Live (secondary) |
 | restaurant fridge removal dubai | ⚪ Long-tail | Commercial | `/blog/commercial-fridge-and-display-chiller-disposal-dubai` | Live (secondary) |
 
+### Storage units & self-storage lockers (added 30 November 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| storage unit clearance dubai | 🟢 Strong | Info → commercial | `/blog/storage-unit-clearance-dubai` | Live (primary) |
+| self storage clearance dubai | 🟢 Strong | Commercial | `/blog/storage-unit-clearance-dubai` | Live (secondary) |
+| clear storage unit dubai | 🟡 Good | Commercial | `/blog/storage-unit-clearance-dubai` | Live (secondary) |
+| storage locker junk removal dubai | ⚪ Long-tail | Commercial | `/blog/storage-unit-clearance-dubai` | Live (secondary) |
+
+### Restaurant & café furniture refits (added 30 November 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| restaurant furniture disposal dubai | 🟢 Strong | Info → commercial | `/blog/restaurant-and-cafe-furniture-disposal-dubai` | Live (primary) |
+| cafe furniture removal dubai | 🟢 Strong | Commercial | `/blog/restaurant-and-cafe-furniture-disposal-dubai` | Live (secondary) |
+| hospitality furniture disposal dubai | 🟡 Good | Commercial | `/blog/restaurant-and-cafe-furniture-disposal-dubai` | Live (secondary) |
+| restaurant refit clearance dubai | ⚪ Long-tail | Commercial | `/blog/restaurant-and-cafe-furniture-disposal-dubai` | Live (secondary) |
+
+### Warehouse shelving & pallet racking (added 30 November 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| warehouse shelving removal dubai | 🟢 Strong | Info → commercial | `/blog/warehouse-shelving-and-pallet-racking-removal-dubai` | Live (primary) |
+| pallet racking removal dubai | 🟢 Strong | Commercial | `/blog/warehouse-shelving-and-pallet-racking-removal-dubai` | Live (secondary) |
+| warehouse clearance dubai | 🟡 Good | Commercial | `/blog/warehouse-shelving-and-pallet-racking-removal-dubai` | Live (secondary) |
+| industrial shelving disposal dubai | ⚪ Long-tail | Commercial | `/blog/warehouse-shelving-and-pallet-racking-removal-dubai` | Live (secondary) |
+
 ---
 
 ## 3. What to build next (in order)
