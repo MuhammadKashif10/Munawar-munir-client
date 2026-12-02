@@ -121,7 +121,7 @@ const post: Post = {
     },
     { h2: "Bundling study desks with broader home office clearances" },
     {
-      p: "A study desk is rarely cleared on its own. When decommissioning a home workspace or refreshing a study, multiple complementary furniture pieces usually need removal:",
+      p: "A study desk is rarely cleared on its own. When decommissioning a home workspace or refreshing a study, multiple complementary furniture pieces usually need removal. For classroom desks in bulk, see our guide to [school furniture disposal in Dubai](/blog/school-and-classroom-furniture-disposal-dubai).",
     },
     {
       ul: [

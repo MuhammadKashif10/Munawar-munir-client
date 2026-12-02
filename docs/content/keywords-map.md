@@ -956,6 +956,33 @@ The client confirmed **garden waste removal** and **cardboard box removal** as s
 | warehouse clearance dubai | 🟡 Good | Commercial | `/blog/warehouse-shelving-and-pallet-racking-removal-dubai` | Live (secondary) |
 | industrial shelving disposal dubai | ⚪ Long-tail | Commercial | `/blog/warehouse-shelving-and-pallet-racking-removal-dubai` | Live (secondary) |
 
+### Shop fittings & retail display fixtures (added 1 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| shop fittings removal dubai | — (not yet checked) | Info → commercial | `/blog/shop-fittings-and-retail-display-removal-dubai` | Live (primary) |
+| retail fixtures removal dubai | — (not yet checked) | Commercial | `/blog/shop-fittings-and-retail-display-removal-dubai` | Live (secondary) |
+| shop strip out dubai | — (not yet checked) | Commercial | `/blog/shop-fittings-and-retail-display-removal-dubai` | Live (secondary) |
+| gondola shelving disposal dubai | — (not yet checked) | Commercial | `/blog/shop-fittings-and-retail-display-removal-dubai` | Live (secondary) |
+
+### School, nursery & classroom furniture (added 1 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| school furniture disposal dubai | — (not yet checked) | Info → commercial | `/blog/school-and-classroom-furniture-disposal-dubai` | Live (primary) |
+| classroom furniture removal dubai | — (not yet checked) | Commercial | `/blog/school-and-classroom-furniture-disposal-dubai` | Live (secondary) |
+| school desks and chairs disposal dubai | — (not yet checked) | Commercial | `/blog/school-and-classroom-furniture-disposal-dubai` | Live (secondary) |
+| nursery school furniture clearance dubai | — (not yet checked) | Commercial | `/blog/school-and-classroom-furniture-disposal-dubai` | Live (secondary) |
+
+### Hospital beds & home-care equipment (added 1 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| hospital bed removal dubai | — (not yet checked) | Info → commercial | `/blog/hospital-bed-and-home-care-bed-removal-dubai` | Live (primary) |
+| electric hospital bed disposal dubai | — (not yet checked) | Commercial | `/blog/hospital-bed-and-home-care-bed-removal-dubai` | Live (secondary) |
+| home care bed removal dubai | — (not yet checked) | Commercial | `/blog/hospital-bed-and-home-care-bed-removal-dubai` | Live (secondary) |
+| medical bed collection dubai | — (not yet checked) | Commercial | `/blog/hospital-bed-and-home-care-bed-removal-dubai` | Live (secondary) |
+
 ---
 
 ## 3. What to build next (in order)

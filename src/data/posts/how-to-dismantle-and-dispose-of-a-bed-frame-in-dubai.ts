@@ -43,7 +43,7 @@ const post: Post = {
     },
     { h2: "Assessing your bed design: wooden platform, Ottoman storage, or bunk bed" },
     {
-      p: "Before picking up tools, you must examine the underlying construction method of your bed frame. Different configurations feature unique load-bearing engineering and distinct hardware assemblies:",
+      p: "Before picking up tools, you must examine the underlying construction method of your bed frame. Different configurations feature unique load-bearing engineering and distinct hardware assemblies. Motorised care beds follow a different process, covered in our guide to [hospital bed removal in Dubai](/blog/hospital-bed-and-home-care-bed-removal-dubai):",
     },
     {
       ol: [

@@ -42,7 +42,7 @@ const post: Post = {
     },
     { h2: "Classifying display cabinets and vitrines in Dubai residences" },
     {
-      p: "Homes across Dubai feature multiple architectural showcase styles, each requiring dedicated dismantling and packaging methods:",
+      p: "Homes across Dubai feature multiple architectural showcase styles, each requiring dedicated dismantling and packaging methods. (Clearing a whole retail unit rather than a home? See our guide to [shop fittings removal in Dubai](/blog/shop-fittings-and-retail-display-removal-dubai).)",
     },
     { h3: "1. Contemporary Italian all-glass vitrines" },
     {
