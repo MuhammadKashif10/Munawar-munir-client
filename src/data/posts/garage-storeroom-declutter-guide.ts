@@ -41,7 +41,7 @@ const post: Post = {
     },
     { h2: "Stay safe while you clear" },
     {
-      p: "Garages are where injuries happen during clear-outs — heavy boxes, sharp tools and things stacked too high. A few precautions make a big difference:",
+      p: "Garages are where injuries happen during clear-outs — heavy boxes, sharp tools and things stacked too high. A few precautions make a big difference. If your garage doubles as a workshop, our [workshop clearance guide](/blog/workshop-and-workbench-clearance-dubai) covers benches, machinery and tools:",
     },
     {
       ul: [

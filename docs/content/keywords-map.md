@@ -983,6 +983,60 @@ The client confirmed **garden waste removal** and **cardboard box removal** as s
 | home care bed removal dubai | — (not yet checked) | Commercial | `/blog/hospital-bed-and-home-care-bed-removal-dubai` | Live (secondary) |
 | medical bed collection dubai | — (not yet checked) | Commercial | `/blog/hospital-bed-and-home-care-bed-removal-dubai` | Live (secondary) |
 
+### Chandeliers, pendant lights & floor lamps (added 2 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| chandelier disposal dubai | — (not yet checked) | Info → commercial | `/blog/chandelier-and-light-fixture-disposal-dubai` | Live (primary) |
+| chandelier removal dubai | — (not yet checked) | Commercial | `/blog/chandelier-and-light-fixture-disposal-dubai` | Live (secondary) |
+| crystal chandelier disposal dubai | — (not yet checked) | Commercial | `/blog/chandelier-and-light-fixture-disposal-dubai` | Live (secondary) |
+| light fixture disposal dubai | — (not yet checked) | Commercial | `/blog/chandelier-and-light-fixture-disposal-dubai` | Live (secondary) |
+
+### Clinic, dental & medical office furniture (added 2 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| clinic furniture disposal dubai | — (not yet checked) | Info → commercial | `/blog/clinic-and-medical-office-furniture-disposal-dubai` | Live (primary) |
+| medical office furniture removal dubai | — (not yet checked) | Commercial | `/blog/clinic-and-medical-office-furniture-disposal-dubai` | Live (secondary) |
+| dental clinic clearance dubai | — (not yet checked) | Commercial | `/blog/clinic-and-medical-office-furniture-disposal-dubai` | Live (secondary) |
+| exam couch disposal dubai | — (not yet checked) | Commercial | `/blog/clinic-and-medical-office-furniture-disposal-dubai` | Live (secondary) |
+
+### Workshops, workbenches & tool storage (added 2 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| workshop clearance dubai | — (not yet checked) | Info → commercial | `/blog/workshop-and-workbench-clearance-dubai` | Live (primary) |
+| workbench removal dubai | — (not yet checked) | Commercial | `/blog/workshop-and-workbench-clearance-dubai` | Live (secondary) |
+| tool cabinet disposal dubai | — (not yet checked) | Commercial | `/blog/workshop-and-workbench-clearance-dubai` | Live (secondary) |
+| workshop junk removal dubai | — (not yet checked) | Commercial | `/blog/workshop-and-workbench-clearance-dubai` | Live (secondary) |
+
+### Hotel & serviced apartment furniture (added 2 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| hotel furniture disposal dubai | — (not yet checked) | Info → commercial | `/blog/hotel-and-serviced-apartment-furniture-disposal-dubai` | Live (primary) |
+| hotel furniture removal dubai | — (not yet checked) | Commercial | `/blog/hotel-and-serviced-apartment-furniture-disposal-dubai` | Live (secondary) |
+| serviced apartment clearance dubai | — (not yet checked) | Commercial | `/blog/hotel-and-serviced-apartment-furniture-disposal-dubai` | Live (secondary) |
+| hospitality ffe disposal dubai | — (not yet checked) | Commercial | `/blog/hotel-and-serviced-apartment-furniture-disposal-dubai` | Live (secondary) |
+
+### Exhibition stands & event props (added 2 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| exhibition stand removal dubai | — (not yet checked) | Info → commercial | `/blog/exhibition-stand-and-event-prop-removal-dubai` | Live (primary) |
+| event waste removal dubai | — (not yet checked) | Commercial | `/blog/exhibition-stand-and-event-prop-removal-dubai` | Live (secondary) |
+| trade show booth disposal dubai | — (not yet checked) | Commercial | `/blog/exhibition-stand-and-event-prop-removal-dubai` | Live (secondary) |
+| pop up display removal dubai | — (not yet checked) | Commercial | `/blog/exhibition-stand-and-event-prop-removal-dubai` | Live (secondary) |
+
+### Maid's room & staff quarters clearance (added 2 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| maids room clearance dubai | — (not yet checked) | Info → commercial | `/blog/maids-room-clearance-dubai` | Live (primary) |
+| maid room furniture removal dubai | — (not yet checked) | Commercial | `/blog/maids-room-clearance-dubai` | Live (secondary) |
+| staff quarters clearance dubai | — (not yet checked) | Commercial | `/blog/maids-room-clearance-dubai` | Live (secondary) |
+| small room furniture disposal dubai | — (not yet checked) | Commercial | `/blog/maids-room-clearance-dubai` | Live (secondary) |
+
 ---
 
 ## 3. What to build next (in order)

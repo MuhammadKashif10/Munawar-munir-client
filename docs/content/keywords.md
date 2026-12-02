@@ -232,6 +232,12 @@ Published ✅ · Planned 🟡 (ordered by priority). Each post links to the serv
 | 110 | shop fittings removal dubai | Shop Fittings Removal in Dubai: Retail Display & Fixture Guide | Info → commercial | office-furniture-removal, junk-removal | ✅ |
 | 111 | school furniture disposal dubai | School Furniture Disposal in Dubai: Classroom Clearance Guide | Info → commercial | office-furniture-removal, junk-removal | ✅ |
 | 112 | hospital bed removal dubai | Hospital Bed Removal in Dubai: Home-Care & Electric Beds | Info → commercial | bed-removal, mattress-removal | ✅ |
+| 113 | chandelier disposal dubai | Chandelier Disposal in Dubai: Crystal, Pendant & Floor Lamps | Info → commercial | luxury-furniture-removal, furniture-pickup-disposal | ✅ |
+| 114 | clinic furniture disposal dubai | Clinic Furniture Disposal in Dubai: Medical Office Clearance Guide | Info → commercial | office-furniture-removal, junk-removal | ✅ |
+| 115 | workshop clearance dubai | Workshop Clearance in Dubai: Workbenches, Tool Chests & Scrap | Info → commercial | junk-removal, garage-storeroom-clearance | ✅ |
+| 116 | hotel furniture disposal dubai | Hotel Furniture Disposal in Dubai: FF&E & Room Clearance Guide | Info → commercial | villa-furniture-clearance, office-furniture-removal | ✅ |
+| 117 | exhibition stand removal dubai | Exhibition Stand Removal in Dubai: Booth & Event Waste Guide | Info → commercial | junk-removal, office-furniture-removal | ✅ |
+| 118 | maids room clearance dubai | Maid's Room Clearance in Dubai: Furniture, Access & Handover | Info → commercial | garage-storeroom-clearance, furniture-removal | ✅ |
 
 **Data update (7 Oct 2026):** Google Autocomplete shows the "free" + "municipality" searches are the single biggest cluster (20 of the top 100 keywords) — post 7 is the top priority. All articles are now **2,000+ words** with key takeaways and FAQs.
 

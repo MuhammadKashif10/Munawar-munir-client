@@ -113,6 +113,12 @@ import warehouseShelvingRemoval from "./posts/warehouse-shelving-and-pallet-rack
 import shopFittingsRemoval from "./posts/shop-fittings-and-retail-display-removal-dubai";
 import schoolFurnitureDisposal from "./posts/school-and-classroom-furniture-disposal-dubai";
 import hospitalBedRemoval from "./posts/hospital-bed-and-home-care-bed-removal-dubai";
+import chandelierDisposal from "./posts/chandelier-and-light-fixture-disposal-dubai";
+import clinicFurnitureDisposal from "./posts/clinic-and-medical-office-furniture-disposal-dubai";
+import workshopClearance from "./posts/workshop-and-workbench-clearance-dubai";
+import hotelFurnitureDisposal from "./posts/hotel-and-serviced-apartment-furniture-disposal-dubai";
+import exhibitionStandRemoval from "./posts/exhibition-stand-and-event-prop-removal-dubai";
+import maidsRoomClearance from "./posts/maids-room-clearance-dubai";
 
 export type Block =
   | { h2: string }
@@ -264,6 +270,12 @@ export const allPosts: Post[] = [
   shopFittingsRemoval,
   schoolFurnitureDisposal,
   hospitalBedRemoval,
+  chandelierDisposal,
+  clinicFurnitureDisposal,
+  workshopClearance,
+  hotelFurnitureDisposal,
+  exhibitionStandRemoval,
+  maidsRoomClearance,
 ];
 
 /** "YYYY-MM-DD" for `now` in Dubai time. */

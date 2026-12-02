@@ -49,7 +49,7 @@ const post: Post = {
     },
     { h2: "Common triggers for reception desk decommissioning and de-fits" },
     {
-      p: "Commercial reception furniture represents a substantial upfront interior fit-out investment, but several corporate milestones regularly prompt desk removal across Dubai business districts:",
+      p: "Commercial reception furniture represents a substantial upfront interior fit-out investment, but several corporate milestones regularly prompt desk removal across Dubai business districts. (Clearing a medical practice? See our guide to [clinic furniture disposal in Dubai](/blog/clinic-and-medical-office-furniture-disposal-dubai).)",
     },
     {
       ul: [
