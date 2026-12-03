@@ -1037,6 +1037,24 @@ The client confirmed **garden waste removal** and **cardboard box removal** as s
 | staff quarters clearance dubai | — (not yet checked) | Commercial | `/blog/maids-room-clearance-dubai` | Live (secondary) |
 | small room furniture disposal dubai | — (not yet checked) | Commercial | `/blog/maids-room-clearance-dubai` | Live (secondary) |
 
+### Flat-pack & ready-to-assemble furniture (added 3 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| flat pack furniture disposal dubai | — (not yet checked) | Info → commercial | `/blog/flat-pack-and-ikea-furniture-disposal-dubai` | Live (primary) |
+| ikea furniture removal dubai | — (not yet checked) | Commercial | `/blog/flat-pack-and-ikea-furniture-disposal-dubai` | Live (secondary) |
+| flat pack dismantling dubai | — (not yet checked) | Commercial | `/blog/flat-pack-and-ikea-furniture-disposal-dubai` | Live (secondary) |
+| particleboard furniture disposal dubai | — (not yet checked) | Commercial | `/blog/flat-pack-and-ikea-furniture-disposal-dubai` | Live (secondary) |
+
+### Kids' bedroom & playroom furniture (added 3 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| kids furniture disposal dubai | — (not yet checked) | Info → commercial | `/blog/kids-bedroom-and-playroom-furniture-removal-dubai` | Live (primary) |
+| playroom clearance dubai | — (not yet checked) | Commercial | `/blog/kids-bedroom-and-playroom-furniture-removal-dubai` | Live (secondary) |
+| toddler bed removal dubai | — (not yet checked) | Commercial | `/blog/kids-bedroom-and-playroom-furniture-removal-dubai` | Live (secondary) |
+| toy storage disposal dubai | — (not yet checked) | Commercial | `/blog/kids-bedroom-and-playroom-furniture-removal-dubai` | Live (secondary) |
+
 ---
 
 ## 3. What to build next (in order)
