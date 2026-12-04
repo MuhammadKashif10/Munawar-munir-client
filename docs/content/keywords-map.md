@@ -1055,6 +1055,33 @@ The client confirmed **garden waste removal** and **cardboard box removal** as s
 | toddler bed removal dubai | — (not yet checked) | Commercial | `/blog/kids-bedroom-and-playroom-furniture-removal-dubai` | Live (secondary) |
 | toy storage disposal dubai | — (not yet checked) | Commercial | `/blog/kids-bedroom-and-playroom-furniture-removal-dubai` | Live (secondary) |
 
+### Bed bug-infested furniture (added 4 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| bed bug furniture disposal dubai | — (not yet checked) | Info → commercial | `/blog/bed-bug-infested-furniture-disposal-dubai` | Live (primary) |
+| bed bug mattress disposal dubai | — (not yet checked) | Commercial | `/blog/bed-bug-infested-furniture-disposal-dubai` | Live (secondary) |
+| infested sofa removal dubai | — (not yet checked) | Commercial | `/blog/bed-bug-infested-furniture-disposal-dubai` | Live (secondary) |
+| throw out bed with bed bugs dubai | — (not yet checked) | Informational | `/blog/bed-bug-infested-furniture-disposal-dubai` | Live (secondary) |
+
+### Hoarder house clearance (added 4 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| hoarder house clearance dubai | — (not yet checked) | Info → commercial | `/blog/hoarder-house-clearance-dubai` | Live (primary) |
+| hoarding clean out dubai | — (not yet checked) | Commercial | `/blog/hoarder-house-clearance-dubai` | Live (secondary) |
+| cluttered home clearance dubai | — (not yet checked) | Commercial | `/blog/hoarder-house-clearance-dubai` | Live (secondary) |
+| full house clear out dubai | — (not yet checked) | Commercial | `/blog/hoarder-house-clearance-dubai` | Live (secondary) |
+
+### Downsizing (added 4 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| downsizing furniture dubai | — (not yet checked) | Info → commercial | `/blog/downsizing-furniture-removal-dubai` | Live (primary) |
+| villa to apartment move dubai furniture | — (not yet checked) | Informational | `/blog/downsizing-furniture-removal-dubai` | Live (secondary) |
+| downsizing clearance dubai | — (not yet checked) | Commercial | `/blog/downsizing-furniture-removal-dubai` | Live (secondary) |
+| what to do with furniture when downsizing | — (not yet checked) | Informational | `/blog/downsizing-furniture-removal-dubai` | Live (secondary) |
+
 ---
 
 ## 3. What to build next (in order)

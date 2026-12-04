@@ -176,6 +176,44 @@ const post: Post = {
         "**Underestimating weight,** especially of steel cabinets that are still full.",
       ],
     },
+    { h2: "Sorting tools: sell, give away or scrap" },
+    {
+      p: "Tools are the most valuable part of many workshops, and the easiest to waste. A few hours of sorting before the clearance can recover a fair amount of money or help someone else get started.",
+    },
+    {
+      p: "Start with the items you would miss most if they went on the truck by mistake. Put everything you plan to keep or sell in one marked corner, or better, move it out of the workshop altogether before the crew arrives. That way nothing valuable ends up mixed with the scrap.",
+    },
+    {
+      ul: [
+        "**Branded power tools in working order:** drills, saws, sanders and routers from well-known brands sell well online. Include the charger and a working battery.",
+        "**Hand tool sets:** complete spanner and socket sets, chisels and clamps are popular with hobbyists. Sell them as sets, not single pieces.",
+        "**Specialist tools:** woodturning lathes, welders and tile cutters attract fewer buyers, so list them early.",
+        "**Worn or broken hand tools:** these go with the scrap metal rather than general waste.",
+        "**Consumables:** sealed boxes of screws, sandpaper and blades can be given away. Opened, mixed boxes usually go in the clearance.",
+      ],
+    },
+    {
+      p: "Remove batteries from cordless tools that you are not selling. Lithium batteries are hazardous waste and should go to a battery collection point, not into the clearance load. Our [junk removal](/services/junk-removal) crew takes the rest, with metal separated for recycling where facilities allow.",
+    },
+    { h2: "Cleaning and handover after a workshop clearance" },
+    {
+      p: "Once the benches and cabinets have gone, the space usually needs more work than an ordinary room. Workshops leave sawdust, oil marks, drill holes and sometimes floor fixings behind.",
+    },
+    {
+      ol: [
+        "**Sweep and vacuum thoroughly,** including behind where cabinets stood, as fine dust spreads into AC returns.",
+        "**Treat oil and grease stains** on concrete or tiled floors with a suitable degreaser.",
+        "**Cap or remove wall and floor fixings** left by benches and racks, or ask a handyman to fill them.",
+        "**Ask an electrician** to check sockets and isolators that powered heavy machines.",
+        "**Photograph the empty space** for your landlord or the next user.",
+      ],
+    },
+    {
+      p: "In villa garages, the community may also expect driveways to be left clear and clean after the truck has loaded. For a full garage reset, our [garage and storeroom clearance](/services/garage-storeroom-clearance) team can clear the rest of the space on the same visit.",
+    },
+    {
+      p: "If you plan to use the space differently afterwards, for example as a home gym or storeroom, this is the moment to do it. An empty, clean floor makes it far easier to fit new shelving, flooring or lighting. Our [garage and storeroom declutter guide](/blog/garage-storeroom-declutter-guide) has ideas for keeping a cleared space organised so it doesn't fill up again within a year.",
+    },
     { h2: "Booking your workshop clearance" },
     {
       p: "Send us photos of the workshop, the heaviest items and the route to the truck on WhatsApp. Tell us about any machinery and whether it is already disconnected. We will confirm a fixed price and a slot, then dismantle, sort and clear the space in one visit.",
@@ -185,6 +223,10 @@ const post: Post = {
     },
   ],
   faqs: [
+    {
+      q: "Do you take tools and tool chests with tools still inside?",
+      a: "We can, but check them first. Tools often have resale value, and drawers can hide batteries, fuel cans or chemicals that we cannot take. Empty anything hazardous and remove what you want to sell before the clearance day.",
+    },
     {
       q: "Do you take workbenches apart?",
       a: "Yes. We unbolt or dismantle benches where possible. Timber benches that will not come apart cleanly are cut down for loading. Fixed benches may need unfixing from walls or floors first.",

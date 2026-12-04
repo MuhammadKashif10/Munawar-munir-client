@@ -28,7 +28,7 @@ const post: Post = {
       p: "In the United Arab Emirates, an estate clearance differs fundamentally from standard domestic removals. Dubai residences—particularly detached luxury villas spanning 4,000 to 12,000 square feet—often contain accumulated possessions gathered over decades of expatriate living across multiple continents.",
     },
     {
-      p: "A full estate cleanout typically encompasses diverse indoor and outdoor zones:",
+      p: "Where possessions have built up to the point that rooms can no longer be used, see our [hoarder house clearance guide](/blog/hoarder-house-clearance-dubai) for a calmer, staged approach. A full estate cleanout typically encompasses diverse indoor and outdoor zones:",
     },
     {
       ul: [

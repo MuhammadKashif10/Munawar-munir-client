@@ -99,7 +99,7 @@ const post: Post = {
       ],
     },
     {
-      p: "Never pass on or donate a mattress that may have bed bugs.",
+      p: "Never pass on or donate a mattress that may have bed bugs. If sofas, headboards or other furniture are affected too, our guide to [bed bug furniture disposal in Dubai](/blog/bed-bug-infested-furniture-disposal-dubai) explains what to keep, what to throw out and how to seal it.",
     },
     { h2: "Why you shouldn't just leave it by the bins" },
     {

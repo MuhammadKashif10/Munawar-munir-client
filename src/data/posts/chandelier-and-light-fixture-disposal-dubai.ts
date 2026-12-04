@@ -180,6 +180,23 @@ const post: Post = {
         "**Throwing fluorescent tubes in general waste** instead of a proper collection point.",
       ],
     },
+    { h2: "Protecting ceilings, floors and stairs on removal day" },
+    {
+      p: "A chandelier rarely leaves a home on its own route. It comes down over a marble floor, travels past painted walls and often goes down a curved villa staircase or through a tower lobby. A little preparation protects the house as well as the fitting.",
+    },
+    {
+      ul: [
+        "**Clear the floor below the fitting** before the electrician starts, and lay a thick blanket where crystals or the canopy could fall.",
+        "**Keep the ceiling rose and hook in place** unless you plan to fit a new light. The electrician should cap the wires and make the point safe.",
+        "**Protect the stair rail and walls** on the route out with blankets or corner guards, especially in narrow stairwells.",
+        "**Carry large frames upright between two people,** never by the arms, which can bend or snap at the joints.",
+        "**Book the service lift** in apartment towers. Rules vary by building, so check with your building management first.",
+        "**Photograph the ceiling and floor** once the fitting has gone, in case your landlord asks about marks at handover.",
+      ],
+    },
+    {
+      p: "If the room is being repainted after the chandelier comes down, plan the removal first. A painter can then fill the old fixing holes and touch up the ceiling in one visit.",
+    },
     { h2: "Booking a chandelier collection" },
     {
       p: "Send us photos of the chandelier, its size and the route out of the home on WhatsApp. Tell us whether it is already down or when the electrician is booked. We will confirm a fixed price and a slot, then wrap, carry and remove it with care.",

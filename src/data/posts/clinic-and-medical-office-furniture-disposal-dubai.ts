@@ -180,6 +180,39 @@ const post: Post = {
     {
       p: "If the clinic stays open during a refurbishment, phase the work room by room. Clear and refit one treatment room at a time, keep the waiting area usable as long as possible, and schedule the noisiest work for evenings or days off. Clear signage helps patients find temporary rooms.",
     },
+    { h2: "Waiting room and reception furniture" },
+    {
+      p: "The waiting area is usually the easiest part of a clinic clearance, and often the most reusable. Reception desks, waiting chairs, coffee tables, children's corners and magazine racks are all general furniture once any IT and signage have been removed.",
+    },
+    {
+      ul: [
+        "**Beam seating and linked chairs:** these are often bolted together and sometimes to the floor. We unbolt them into single units so they fit through doors and lifts.",
+        "**Reception counters:** built-in counters may be fixed to the wall and wired for computers and phones. Ask your IT provider to remove cables and equipment first.",
+        "**Vinyl and fabric chairs:** clean, undamaged chairs can often be reused in another branch or office. Split or stained seats are usually disposed of.",
+        "**Children's play corners:** small tables, toy boxes and foam mats are handled like any other furniture, provided toys have been cleaned or bagged.",
+        "**Screens and partitions:** freestanding privacy screens fold flat; fixed glass panels need a fit-out contractor to unfix them.",
+      ],
+    },
+    {
+      p: "If you are refurbishing rather than closing, consider keeping the waiting-room furniture in place until the new pieces arrive. Patients then always have somewhere to sit. Our guide to [reception desk and counter removal](/blog/reception-desk-and-counter-removal-dubai) covers built-in counters in more detail.",
+    },
+    { h2: "Handing back a clinic unit to the landlord" },
+    {
+      p: "When a clinic closes or relocates, the lease usually requires the unit to be returned in an agreed condition. That can range from simply empty to fully stripped back to shell and core. Check the lease and your landlord's handover requirements before booking any work.",
+    },
+    {
+      ol: [
+        "**Confirm the clinical clearance is complete:** clinical waste, medicines and regulated equipment removed by the right specialists, with paperwork kept.",
+        "**Clear furniture and general items** with a removal crew, room by room.",
+        "**Arrange any strip-out** of fitted joinery, partitions or flooring through a fit-out contractor, if the lease requires it.",
+        "**Clean the unit** and repair minor wall damage left by wall-mounted cabinets and monitors.",
+        "**Photograph every room** once empty, for your handover records.",
+        "**Return access cards and keys** to building management and the landlord.",
+      ],
+    },
+    {
+      p: "Office towers and medical centres often have their own rules for contractors, lifts and working hours. Rules vary by building, so check with building management early. For a wider view of commercial clearances, our [office furniture removal](/services/office-furniture-removal) team works to the same building requirements every week.",
+    },
     { h2: "Booking your clinic clearance" },
     {
       p: "Once the clinical items are cleared, send us photos of each room, the storerooms and the route to the lift on WhatsApp. We will confirm a fixed price and a slot that fits your clinic hours and the building's rules.",
@@ -189,6 +222,10 @@ const post: Post = {
     },
   ],
   faqs: [
+    {
+      q: "Can you clear a clinic outside opening hours?",
+      a: "Yes, where the building allows it. Many clinics prefer early mornings, evenings or a closed day so patients are not disturbed. Check permitted working hours and service-lift times with building management, then tell us the slot when you book.",
+    },
     {
       q: "Do you collect clinical waste from clinics?",
       a: "No. Sharps, dressings, specimens and contaminated items must go through a licensed clinical-waste contractor. We only collect furniture and general non-clinical items.",

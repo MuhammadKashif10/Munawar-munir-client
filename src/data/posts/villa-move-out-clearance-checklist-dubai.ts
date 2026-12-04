@@ -111,7 +111,7 @@ const post: Post = {
       p: "Some landlords are happy for tenants to leave certain items — a dining table or garden furniture, for example — but many expect the villa to be handed back as it was received. Check your contract or ask in writing before you assume anything can stay. If it has to go, include it in your clearance booking rather than leaving it for a separate trip.",
     },
     {
-      p: "For pieces in good condition, you have three options: sell them, donate them, or hand them to a removal company that routes usable items to donation. Our guide to [selling, donating or disposing of old furniture](/blog/sell-donate-or-dispose-old-furniture-dubai) explains how to decide quickly.",
+      p: "For pieces in good condition, you have three options: sell them, donate them, or hand them to a removal company that routes usable items to donation. Our guide to [selling, donating or disposing of old furniture](/blog/sell-donate-or-dispose-old-furniture-dubai) explains how to decide quickly. If you are moving to a smaller home, our guide to [downsizing furniture in Dubai](/blog/downsizing-furniture-removal-dubai) helps you choose what to take.",
     },
     { h2: "What furniture actually sells before a move" },
     {
