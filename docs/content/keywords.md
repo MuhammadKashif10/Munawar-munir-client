@@ -243,6 +243,9 @@ Published ✅ · Planned 🟡 (ordered by priority). Each post links to the serv
 | 121 | bed bug furniture disposal dubai | Bed Bug Furniture Disposal in Dubai: Safe Removal Guide | Info → commercial | mattress-removal, bed-removal, sofa-removal | ✅ |
 | 122 | hoarder house clearance dubai | Hoarder House Clearance in Dubai: A Calm, Step-by-Step Guide | Info → commercial | villa-furniture-clearance, junk-removal, furniture-removal | ✅ |
 | 123 | downsizing furniture dubai | Downsizing in Dubai: What to Do With Furniture That Won't Fit | Info → commercial | villa-furniture-clearance, furniture-pickup-disposal, luxury-furniture-removal | ✅ |
+| 124 | antique furniture removal dubai | Antique Furniture Removal in Dubai: Sell, Store or Dispose Safely | Info → commercial | luxury-furniture-removal, wardrobe-cabinet-removal | ✅ |
+| 125 | declutter home dubai | How to Declutter Your Home in Dubai: A Room-by-Room Guide | Informational | junk-removal, furniture-pickup-disposal | ✅ |
+| 126 | furnished apartment furniture removal dubai | Furnished Apartment Furniture Removal in Dubai: A Tenant's Guide | Info → commercial | furniture-removal, furniture-pickup-disposal | ✅ |
 
 **Data update (7 Oct 2026):** Google Autocomplete shows the "free" + "municipality" searches are the single biggest cluster (20 of the top 100 keywords) — post 7 is the top priority. All articles are now **2,000+ words** with key takeaways and FAQs.
 

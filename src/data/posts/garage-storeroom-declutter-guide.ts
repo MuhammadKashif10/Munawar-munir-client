@@ -74,7 +74,7 @@ const post: Post = {
     },
     { h2: "Decluttering with the family" },
     {
-      p: "Shared garages hold shared clutter, and disagreements slow everything down. Agree the rules before you start: each person decides on their own belongings, shared items need a quick yes from everyone, and anything nobody claims by the end of the day goes. Give children a box each and let them choose which toys and sports kit to keep — they're far more willing to let go of things when it's their decision. Set a time limit for discussions, and park anything contentious in a 'decide later' box so the rest of the clear-out keeps moving.",
+      p: "Shared garages hold shared clutter, and disagreements slow everything down. Agree the rules before you start: each person decides on their own belongings, shared items need a quick yes from everyone, and anything nobody claims by the end of the day goes. Give children a box each and let them choose which toys and sports kit to keep — they're far more willing to let go of things when it's their decision. Set a time limit for discussions, and park anything contentious in a 'decide later' box so the rest of the clear-out keeps moving. For the rest of the house, follow our [room-by-room guide to decluttering your home in Dubai](/blog/how-to-declutter-your-home-in-dubai).",
     },
     { h2: "Things that usually go" },
     {

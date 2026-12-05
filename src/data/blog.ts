@@ -124,6 +124,9 @@ import kidsFurnitureRemoval from "./posts/kids-bedroom-and-playroom-furniture-re
 import bedBugFurnitureDisposal from "./posts/bed-bug-infested-furniture-disposal-dubai";
 import hoarderHouseClearance from "./posts/hoarder-house-clearance-dubai";
 import downsizingFurniture from "./posts/downsizing-furniture-removal-dubai";
+import antiqueFurnitureRemoval from "./posts/antique-and-vintage-furniture-removal-dubai";
+import declutterHome from "./posts/how-to-declutter-your-home-in-dubai";
+import furnishedApartmentRemoval from "./posts/furnished-apartment-furniture-removal-dubai";
 
 export type Block =
   | { h2: string }
@@ -286,6 +289,9 @@ export const allPosts: Post[] = [
   bedBugFurnitureDisposal,
   hoarderHouseClearance,
   downsizingFurniture,
+  antiqueFurnitureRemoval,
+  declutterHome,
+  furnishedApartmentRemoval,
 ];
 
 /** "YYYY-MM-DD" for `now` in Dubai time. */

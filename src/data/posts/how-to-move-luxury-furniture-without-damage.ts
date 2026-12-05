@@ -87,7 +87,7 @@ const post: Post = {
     },
     { h2: "Antiques and heritage pieces" },
     {
-      p: "Older furniture behaves differently from modern pieces. Joints may have loosened over decades, original finishes are thinner and harder to repair, and hardware such as handles, hinges and decorative mounts can be fragile or irreplaceable. Experienced handlers check joints before lifting, remove loose hardware and pack it separately, support pieces from their strongest points rather than from legs or arms, and avoid sudden temperature changes where possible. If a piece has sentimental or historical value, tell the crew before they start — it changes how they plan the lift.",
+      p: "Older furniture behaves differently from modern pieces. Joints may have loosened over decades, original finishes are thinner and harder to repair, and hardware such as handles, hinges and decorative mounts can be fragile or irreplaceable. Experienced handlers check joints before lifting, remove loose hardware and pack it separately, support pieces from their strongest points rather than from legs or arms, and avoid sudden temperature changes where possible. If a piece has sentimental or historical value, tell the crew before they start — it changes how they plan the lift. Our guide to [antique furniture removal in Dubai](/blog/antique-and-vintage-furniture-removal-dubai) covers valuing, selling and storing older pieces too.",
     },
     { h2: "Pianos and other specialist items" },
     {

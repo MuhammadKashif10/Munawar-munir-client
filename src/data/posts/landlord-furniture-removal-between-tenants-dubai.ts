@@ -114,7 +114,7 @@ const post: Post = {
     },
     { h2: "Deciding what to keep, refurbish, or clear before the next lease" },
     {
-      p: "When preparing a furnished or semi-furnished rental property for incoming tenants, landlords must assess each piece critically. Keeping tired, dated, or partially damaged furniture often degrades rental appeal, lowers prospective rent, and attracts less reliable tenants.",
+      p: "When preparing a furnished or semi-furnished rental property for incoming tenants, landlords must assess each piece critically. Keeping tired, dated, or partially damaged furniture often degrades rental appeal, lowers prospective rent, and attracts less reliable tenants. If a current tenant asks to remove some of your furniture mid-lease, our [furnished apartment furniture removal guide](/blog/furnished-apartment-furniture-removal-dubai) explains the tenant side of that agreement.",
     },
     {
       p: "Apply this practical evaluation rubric to every piece of furniture during property turnover:",

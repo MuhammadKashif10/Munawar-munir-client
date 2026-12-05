@@ -1082,6 +1082,33 @@ The client confirmed **garden waste removal** and **cardboard box removal** as s
 | downsizing clearance dubai | — (not yet checked) | Commercial | `/blog/downsizing-furniture-removal-dubai` | Live (secondary) |
 | what to do with furniture when downsizing | — (not yet checked) | Informational | `/blog/downsizing-furniture-removal-dubai` | Live (secondary) |
 
+### Antique & vintage furniture (added 5 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| antique furniture removal dubai | — (not yet checked) | Info → commercial | `/blog/antique-and-vintage-furniture-removal-dubai` | Live (primary) |
+| vintage furniture removal dubai | — (not yet checked) | Commercial | `/blog/antique-and-vintage-furniture-removal-dubai` | Live (secondary) |
+| old furniture valuation dubai | — (not yet checked) | Informational | `/blog/antique-and-vintage-furniture-removal-dubai` | Live (secondary) |
+| moving antique furniture dubai | — (not yet checked) | Commercial | `/blog/antique-and-vintage-furniture-removal-dubai` | Live (secondary) |
+
+### Home decluttering (added 5 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| declutter home dubai | — (not yet checked) | Informational | `/blog/how-to-declutter-your-home-in-dubai` | Live (primary) |
+| decluttering service dubai | — (not yet checked) | Commercial | `/blog/how-to-declutter-your-home-in-dubai` | Live (secondary) |
+| how to declutter apartment dubai | — (not yet checked) | Informational | `/blog/how-to-declutter-your-home-in-dubai` | Live (secondary) |
+| declutter before moving dubai | — (not yet checked) | Informational | `/blog/how-to-declutter-your-home-in-dubai` | Live (secondary) |
+
+### Furnished apartment furniture (tenants) (added 5 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| furnished apartment furniture removal dubai | — (not yet checked) | Info → commercial | `/blog/furnished-apartment-furniture-removal-dubai` | Live (primary) |
+| remove landlord furniture dubai | — (not yet checked) | Informational | `/blog/furnished-apartment-furniture-removal-dubai` | Live (secondary) |
+| furnished flat move out dubai | — (not yet checked) | Informational | `/blog/furnished-apartment-furniture-removal-dubai` | Live (secondary) |
+| store landlord furniture dubai | — (not yet checked) | Commercial | `/blog/furnished-apartment-furniture-removal-dubai` | Live (secondary) |
+
 ---
 
 ## 3. What to build next (in order)
