@@ -54,7 +54,7 @@ const post: Post = {
       ],
     },
     {
-      p: "Identifying your exact bed style ensures you gather the correct tools and anticipate tricky mechanical steps before loosening the first bolt.",
+      p: "Identifying your exact bed style ensures you gather the correct tools and anticipate tricky mechanical steps before loosening the first bolt. Fold-away beds fixed to the wall are a different job again — see our guide to [Murphy bed removal in Dubai](/blog/murphy-bed-and-wall-bed-removal-dubai).",
     },
     { h2: "Essential tools and protective materials for bed disassembly" },
     {

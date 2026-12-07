@@ -168,7 +168,7 @@ const post: Post = {
     },
     { h2: "Clearing the garden at the same time" },
     {
-      p: "A hot tub removal is often part of a bigger garden refresh. While the crew is on site, it's easy to clear old loungers, planters, a broken parasol and green waste. Our [garden waste removal](/services/garden-waste-removal) service covers cuttings and soil bags, and our [villa furniture clearance](/services/villa-furniture-clearance) team can clear the rest of the house if you are moving out.",
+      p: "A hot tub removal is often part of a bigger garden refresh. While the crew is on site, it's easy to clear old loungers, planters, a broken parasol and green waste. Our [garden waste removal](/services/garden-waste-removal) service covers cuttings and soil bags, and our [villa furniture clearance](/services/villa-furniture-clearance) team can clear the rest of the house if you are moving out. If there's an outdoor or home sauna to go as well, our guide to [sauna removal in Dubai](/blog/home-sauna-removal-dubai) explains how it's dismantled.",
     },
     { h2: "Book a hot tub removal" },
     {

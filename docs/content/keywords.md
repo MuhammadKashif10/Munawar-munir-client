@@ -246,6 +246,9 @@ Published ✅ · Planned 🟡 (ordered by priority). Each post links to the serv
 | 124 | antique furniture removal dubai | Antique Furniture Removal in Dubai: Sell, Store or Dispose Safely | Info → commercial | luxury-furniture-removal, wardrobe-cabinet-removal | ✅ |
 | 125 | declutter home dubai | How to Declutter Your Home in Dubai: A Room-by-Room Guide | Informational | junk-removal, furniture-pickup-disposal | ✅ |
 | 126 | furnished apartment furniture removal dubai | Furnished Apartment Furniture Removal in Dubai: A Tenant's Guide | Info → commercial | furniture-removal, furniture-pickup-disposal | ✅ |
+| 127 | murphy bed removal dubai | Murphy Bed Removal in Dubai: Taking Down a Wall Bed Safely | Info → commercial | bed-removal, wardrobe-cabinet-removal, furniture-removal | ✅ |
+| 128 | sauna removal dubai | Home Sauna Removal in Dubai: Infrared Cabins and Villa Saunas | Info → commercial | villa-furniture-clearance, junk-removal, luxury-furniture-removal | ✅ |
+| 129 | pet furniture disposal dubai | Pet Furniture Disposal in Dubai: Crates, Cat Trees and Kennels | Info → commercial | junk-removal, sofa-removal, furniture-pickup-disposal | ✅ |
 
 **Data update (7 Oct 2026):** Google Autocomplete shows the "free" + "municipality" searches are the single biggest cluster (20 of the top 100 keywords) — post 7 is the top priority. All articles are now **2,000+ words** with key takeaways and FAQs.
 

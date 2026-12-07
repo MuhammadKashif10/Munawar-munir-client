@@ -1109,6 +1109,33 @@ The client confirmed **garden waste removal** and **cardboard box removal** as s
 | furnished flat move out dubai | — (not yet checked) | Informational | `/blog/furnished-apartment-furniture-removal-dubai` | Live (secondary) |
 | store landlord furniture dubai | — (not yet checked) | Commercial | `/blog/furnished-apartment-furniture-removal-dubai` | Live (secondary) |
 
+### Murphy beds & wall beds (added 7 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| murphy bed removal dubai | — (not yet checked) | Info → commercial | `/blog/murphy-bed-and-wall-bed-removal-dubai` | Live (primary) |
+| wall bed removal dubai | — (not yet checked) | Commercial | `/blog/murphy-bed-and-wall-bed-removal-dubai` | Live (secondary) |
+| how to dismantle a murphy bed | — (not yet checked) | Informational | `/blog/murphy-bed-and-wall-bed-removal-dubai` | Live (secondary) |
+| wall bed disposal dubai | — (not yet checked) | Commercial | `/blog/murphy-bed-and-wall-bed-removal-dubai` | Live (secondary) |
+
+### Home saunas (added 7 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| sauna removal dubai | — (not yet checked) | Info → commercial | `/blog/home-sauna-removal-dubai` | Live (primary) |
+| infrared sauna removal dubai | — (not yet checked) | Commercial | `/blog/home-sauna-removal-dubai` | Live (secondary) |
+| sauna disposal dubai | — (not yet checked) | Commercial | `/blog/home-sauna-removal-dubai` | Live (secondary) |
+| outdoor sauna removal dubai | — (not yet checked) | Commercial | `/blog/home-sauna-removal-dubai` | Live (secondary) |
+
+### Pet furniture (added 7 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| pet furniture disposal dubai | — (not yet checked) | Info → commercial | `/blog/pet-furniture-disposal-dubai` | Live (primary) |
+| dog crate disposal dubai | — (not yet checked) | Informational | `/blog/pet-furniture-disposal-dubai` | Live (secondary) |
+| cat tree disposal dubai | — (not yet checked) | Informational | `/blog/pet-furniture-disposal-dubai` | Live (secondary) |
+| pet damaged sofa removal dubai | — (not yet checked) | Commercial | `/blog/pet-furniture-disposal-dubai` | Live (secondary) |
+
 ---
 
 ## 3. What to build next (in order)

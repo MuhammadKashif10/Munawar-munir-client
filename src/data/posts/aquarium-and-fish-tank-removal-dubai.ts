@@ -155,7 +155,7 @@ const post: Post = {
       ],
     },
     {
-      p: "Whether you need a single 200-litre tank removed or a complete estate clearance, combine your booking with our dedicated [furniture removal](/services/furniture-removal), [villa furniture clearance](/services/villa-furniture-clearance), and [junk removal](/services/junk-removal) services for a completely seamless handover experience.",
+      p: "Whether you need a single 200-litre tank removed or a complete estate clearance, combine your booking with our dedicated [furniture removal](/services/furniture-removal), [villa furniture clearance](/services/villa-furniture-clearance), and [junk removal](/services/junk-removal) services for a completely seamless handover experience. Clearing other pet items too? Our guide to [pet furniture disposal in Dubai](/blog/pet-furniture-disposal-dubai) covers crates, cat trees and kennels.",
     },
   ],
   faqs: [
