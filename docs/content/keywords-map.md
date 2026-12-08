@@ -1136,6 +1136,33 @@ The client confirmed **garden waste removal** and **cardboard box removal** as s
 | cat tree disposal dubai | — (not yet checked) | Informational | `/blog/pet-furniture-disposal-dubai` | Live (secondary) |
 | pet damaged sofa removal dubai | — (not yet checked) | Commercial | `/blog/pet-furniture-disposal-dubai` | Live (secondary) |
 
+### Bicycles (added 8 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| bicycle disposal dubai | — (not yet checked) | Info → commercial | `/blog/bicycle-disposal-dubai` | Live (primary) |
+| old bike disposal dubai | — (not yet checked) | Commercial | `/blog/bicycle-disposal-dubai` | Live (secondary) |
+| e-bike disposal dubai | — (not yet checked) | Informational | `/blog/bicycle-disposal-dubai` | Live (secondary) |
+| abandoned bicycle building dubai | — (not yet checked) | Informational | `/blog/bicycle-disposal-dubai` | Live (secondary) |
+
+### Strollers & baby gear (added 8 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| baby stroller disposal dubai | — (not yet checked) | Info → commercial | `/blog/baby-stroller-and-baby-gear-disposal-dubai` | Live (primary) |
+| pram disposal dubai | — (not yet checked) | Commercial | `/blog/baby-stroller-and-baby-gear-disposal-dubai` | Live (secondary) |
+| car seat disposal dubai | — (not yet checked) | Informational | `/blog/baby-stroller-and-baby-gear-disposal-dubai` | Live (secondary) |
+| baby gear donation dubai | — (not yet checked) | Informational | `/blog/baby-stroller-and-baby-gear-disposal-dubai` | Live (secondary) |
+
+### Kayaks & paddleboards (added 8 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| kayak disposal dubai | — (not yet checked) | Info → commercial | `/blog/kayak-and-paddleboard-disposal-dubai` | Live (primary) |
+| paddleboard disposal dubai | — (not yet checked) | Commercial | `/blog/kayak-and-paddleboard-disposal-dubai` | Live (secondary) |
+| surfboard disposal dubai | — (not yet checked) | Commercial | `/blog/kayak-and-paddleboard-disposal-dubai` | Live (secondary) |
+| water sports equipment removal dubai | — (not yet checked) | Commercial | `/blog/kayak-and-paddleboard-disposal-dubai` | Live (secondary) |
+
 ---
 
 ## 3. What to build next (in order)

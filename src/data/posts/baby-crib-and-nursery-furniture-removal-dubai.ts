@@ -52,7 +52,7 @@ const post: Post = {
     },
     { h3: "3. Used cot mattresses and infant hygiene regulations" },
     {
-      p: "Unlike solid timber furniture, used baby cot mattresses are rarely accepted by charitable organisations due to strict hygiene guidelines, allergy risks, and Sudden Infant Death Syndrome (SIDS) prevention guidelines recommending a fresh, firm mattress for every newborn. Used cot mattresses should be directed to licensed textile and foam recycling processors. Read our comprehensive guide on [how to get rid of an old mattress in Dubai](/blog/how-to-get-rid-of-an-old-mattress-in-dubai) for mattress recycling details.",
+      p: "Unlike solid timber furniture, used baby cot mattresses are rarely accepted by charitable organisations due to strict hygiene guidelines, allergy risks, and Sudden Infant Death Syndrome (SIDS) prevention guidelines recommending a fresh, firm mattress for every newborn. Used cot mattresses should be directed to licensed textile and foam recycling processors. Read our comprehensive guide on [how to get rid of an old mattress in Dubai](/blog/how-to-get-rid-of-an-old-mattress-in-dubai) for mattress recycling details. For strollers, car seats and high chairs, see our guide to [baby stroller disposal in Dubai](/blog/baby-stroller-and-baby-gear-disposal-dubai).",
     },
     { h2: "Assessing nursery suite components and dismantling needs" },
     {

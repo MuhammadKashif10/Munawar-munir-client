@@ -112,7 +112,7 @@ const post: Post = {
       ],
     },
     {
-      p: "Booking a professional [junk removal](/services/junk-removal) service guarantees that every material stream is segregated ethically, supporting the UAE's circular economy agenda.",
+      p: "Booking a professional [junk removal](/services/junk-removal) service guarantees that every material stream is segregated ethically, supporting the UAE's circular economy agenda. Clearing an outdoor road bike or a child's bike as well? Our guide to [bicycle disposal in Dubai](/blog/bicycle-disposal-dubai) covers those.",
     },
     { h2: "Donation and secondary life options for functional fitness gear" },
     {

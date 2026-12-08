@@ -81,7 +81,7 @@ const post: Post = {
       ul: [
         "Boxes from previous moves that were never unpacked — follow our guide on [cardboard box recycling in Dubai](/blog/cardboard-box-recycling-dubai) or have our [cardboard box removal](/services/cardboard-box-removal) service take them all in one go",
         "Broken fans, heaters and small appliances",
-        "Old bikes, scooters, toys and sports equipment nobody uses",
+        "Old bikes, scooters, toys and sports equipment nobody uses — see our guides to [bicycle disposal in Dubai](/blog/bicycle-disposal-dubai) and [kayak and paddleboard disposal](/blog/kayak-and-paddleboard-disposal-dubai)",
         "Leftover tiles, wood and fit-out materials",
         "Furniture that was 'stored for later' and never came back",
         "Old mattresses and bed frames from spare rooms",
