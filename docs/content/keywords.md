@@ -249,6 +249,9 @@ Published ✅ · Planned 🟡 (ordered by priority). Each post links to the serv
 | 127 | murphy bed removal dubai | Murphy Bed Removal in Dubai: Taking Down a Wall Bed Safely | Info → commercial | bed-removal, wardrobe-cabinet-removal, furniture-removal | ✅ |
 | 128 | sauna removal dubai | Home Sauna Removal in Dubai: Infrared Cabins and Villa Saunas | Info → commercial | villa-furniture-clearance, junk-removal, luxury-furniture-removal | ✅ |
 | 129 | pet furniture disposal dubai | Pet Furniture Disposal in Dubai: Crates, Cat Trees and Kennels | Info → commercial | junk-removal, sofa-removal, furniture-pickup-disposal | ✅ |
+| 130 | bicycle disposal dubai | Bicycle Disposal in Dubai: Old Bikes, Kids' Bikes and E-Bikes | Info → commercial | junk-removal, garage-storeroom-clearance, furniture-pickup-disposal | ✅ |
+| 131 | baby stroller disposal dubai | Baby Stroller Disposal in Dubai: Prams, Car Seats and High Chairs | Info → commercial | junk-removal, furniture-pickup-disposal, furniture-removal | ✅ |
+| 132 | kayak disposal dubai | Kayak and Paddleboard Disposal in Dubai: Boards, Surfboards and Gear | Info → commercial | villa-furniture-clearance, garage-storeroom-clearance, junk-removal | ✅ |
 
 **Data update (7 Oct 2026):** Google Autocomplete shows the "free" + "municipality" searches are the single biggest cluster (20 of the top 100 keywords) — post 7 is the top priority. All articles are now **2,000+ words** with key takeaways and FAQs.
 
