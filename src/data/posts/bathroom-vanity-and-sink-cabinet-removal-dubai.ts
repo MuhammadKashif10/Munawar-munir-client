@@ -71,7 +71,7 @@ const post: Post = {
     },
     { h3: "1. Contractor strip-out skip (for full villa renovations)" },
     {
-      p: "If you are stripping out an entire bathroom—including floor tiles, bathtub, and plasterboard—your main renovation contractor will usually order a community-approved debris skip. Always check that your contractor has obtained the community fit-out permit first, especially in [Arabian Ranches](/areas/arabian-ranches), [The Springs](/areas/the-springs), or [Dubai Hills Estate](/areas/dubai-hills-estate). See our [renovation waste disposal guide](/blog/renovation-waste-disposal-dubai) for how fit-out debris rules work.",
+      p: "If you are stripping out an entire bathroom—including floor tiles, bathtub, and plasterboard—your main renovation contractor will usually order a community-approved debris skip. Always check that your contractor has obtained the community fit-out permit first, especially in [Arabian Ranches](/areas/arabian-ranches), [The Springs](/areas/the-springs), or [Dubai Hills Estate](/areas/dubai-hills-estate). See our [renovation waste disposal guide](/blog/renovation-waste-disposal-dubai) for how fit-out debris rules work, and our guide to [bathtub removal in Dubai](/blog/bathtub-removal-dubai) for taking out the bath itself.",
     },
     { h3: "2. Dubai Municipality bulky waste collection" },
     {

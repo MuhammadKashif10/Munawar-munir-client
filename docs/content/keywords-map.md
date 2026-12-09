@@ -1163,6 +1163,33 @@ The client confirmed **garden waste removal** and **cardboard box removal** as s
 | surfboard disposal dubai | — (not yet checked) | Commercial | `/blog/kayak-and-paddleboard-disposal-dubai` | Live (secondary) |
 | water sports equipment removal dubai | — (not yet checked) | Commercial | `/blog/kayak-and-paddleboard-disposal-dubai` | Live (secondary) |
 
+### Christmas trees (added 9 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| christmas tree disposal dubai | — (not yet checked) | Info → commercial | `/blog/christmas-tree-disposal-dubai` | Live (primary) |
+| christmas tree recycling dubai | — (not yet checked) | Informational | `/blog/christmas-tree-disposal-dubai` | Live (secondary) |
+| artificial christmas tree disposal dubai | — (not yet checked) | Commercial | `/blog/christmas-tree-disposal-dubai` | Live (secondary) |
+| christmas lights disposal dubai | — (not yet checked) | Informational | `/blog/christmas-tree-disposal-dubai` | Live (secondary) |
+
+### Bathtubs (added 9 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| bathtub removal dubai | — (not yet checked) | Info → commercial | `/blog/bathtub-removal-dubai` | Live (primary) |
+| bathtub disposal dubai | — (not yet checked) | Commercial | `/blog/bathtub-removal-dubai` | Live (secondary) |
+| cast iron bathtub removal dubai | — (not yet checked) | Commercial | `/blog/bathtub-removal-dubai` | Live (secondary) |
+| replace bathtub with shower dubai | — (not yet checked) | Informational | `/blog/bathtub-removal-dubai` | Live (secondary) |
+
+### Garden fountains & water features (added 9 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| garden fountain removal dubai | — (not yet checked) | Info → commercial | `/blog/garden-fountain-and-water-feature-removal-dubai` | Live (primary) |
+| water feature removal dubai | — (not yet checked) | Commercial | `/blog/garden-fountain-and-water-feature-removal-dubai` | Live (secondary) |
+| garden statue disposal dubai | — (not yet checked) | Commercial | `/blog/garden-fountain-and-water-feature-removal-dubai` | Live (secondary) |
+| pond removal dubai | — (not yet checked) | Commercial | `/blog/garden-fountain-and-water-feature-removal-dubai` | Live (secondary) |
+
 ---
 
 ## 3. What to build next (in order)

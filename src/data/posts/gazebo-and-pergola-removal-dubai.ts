@@ -36,7 +36,7 @@ const post: Post = {
       ],
     },
     {
-      p: "Coordinating the professional dismantling of outdoor structures as part of your comprehensive [villa furniture clearance](/services/villa-furniture-clearance) ensures that your garden passes developer scrutiny on the first inspection — just as vacating tenants must coordinate [garden shed removal](/blog/garden-shed-removal-dubai) for outdoor tool stores. If the garden also has an old spa, see our guide on [hot tub and jacuzzi removal in Dubai](/blog/hot-tub-and-jacuzzi-removal-dubai).",
+      p: "Coordinating the professional dismantling of outdoor structures as part of your comprehensive [villa furniture clearance](/services/villa-furniture-clearance) ensures that your garden passes developer scrutiny on the first inspection — just as vacating tenants must coordinate [garden shed removal](/blog/garden-shed-removal-dubai) for outdoor tool stores. If the garden also has an old spa, see our guide on [hot tub and jacuzzi removal in Dubai](/blog/hot-tub-and-jacuzzi-removal-dubai). Removing a fountain or statue too? Read our guide to [garden fountain removal in Dubai](/blog/garden-fountain-and-water-feature-removal-dubai).",
     },
     { h2: "Types of outdoor shade structures and their dismantling complexities" },
     {

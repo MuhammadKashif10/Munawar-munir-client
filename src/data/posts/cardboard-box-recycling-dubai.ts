@@ -177,7 +177,7 @@ const post: Post = {
     },
     {
       ol: [
-        "**Designate a single packing consolidation zone:** Pick one area—such as the garage, a storeroom, or a secondary bedroom—to store flattened boxes as you unpack. For apartments, consult our guide on [how to prepare your apartment for furniture removal](/blog/prepare-apartment-for-furniture-removal-dubai) for advice on keeping corridors clear.",
+        "**Designate a single packing consolidation zone:** Pick one area—such as the garage, a storeroom, or a secondary bedroom—to store flattened boxes as you unpack. For apartments, consult our guide on [how to prepare your apartment for furniture removal](/blog/prepare-apartment-for-furniture-removal-dubai) for advice on keeping corridors clear. After the festive season, our guide to [Christmas tree disposal in Dubai](/blog/christmas-tree-disposal-dubai) covers gift boxes, packaging and the tree itself.",
         "**Unpack essential rooms first:** Focus on the master bedroom, children's rooms, and kitchen first. As each box is emptied, immediately remove the packing paper, slice the bottom tape, and carry the flat panel to your consolidation zone.",
         "**Bag packing paper separately:** Dedicate one large wardrobe box specifically for crumpling and storing clean packing paper. Compressing packing paper into a dedicated box keeps your floors clean and prevents paper scraps from drifting across rooms.",
         "**Bundle foam and plastics together:** Place all expanded polystyrene blocks and bubble wrap into large clear plastic bags to prevent static cling and lightweight pieces blowing outdoors.",

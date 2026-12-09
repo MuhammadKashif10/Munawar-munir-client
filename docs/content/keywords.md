@@ -252,6 +252,9 @@ Published ✅ · Planned 🟡 (ordered by priority). Each post links to the serv
 | 130 | bicycle disposal dubai | Bicycle Disposal in Dubai: Old Bikes, Kids' Bikes and E-Bikes | Info → commercial | junk-removal, garage-storeroom-clearance, furniture-pickup-disposal | ✅ |
 | 131 | baby stroller disposal dubai | Baby Stroller Disposal in Dubai: Prams, Car Seats and High Chairs | Info → commercial | junk-removal, furniture-pickup-disposal, furniture-removal | ✅ |
 | 132 | kayak disposal dubai | Kayak and Paddleboard Disposal in Dubai: Boards, Surfboards and Gear | Info → commercial | villa-furniture-clearance, garage-storeroom-clearance, junk-removal | ✅ |
+| 133 | christmas tree disposal dubai | Christmas Tree Disposal in Dubai: Real and Artificial Trees | Info → commercial | garden-waste-removal, junk-removal, cardboard-box-removal | ✅ |
+| 134 | bathtub removal dubai | Bathtub Removal in Dubai: Freestanding, Built-In and Cast Iron Tubs | Info → commercial | junk-removal, villa-furniture-clearance, furniture-removal | ✅ |
+| 135 | garden fountain removal dubai | Garden Fountain Removal in Dubai: Water Features, Statues and Urns | Info → commercial | garden-waste-removal, villa-furniture-clearance, junk-removal | ✅ |
 
 **Data update (7 Oct 2026):** Google Autocomplete shows the "free" + "municipality" searches are the single biggest cluster (20 of the top 100 keywords) — post 7 is the top priority. All articles are now **2,000+ words** with key takeaways and FAQs.
 
