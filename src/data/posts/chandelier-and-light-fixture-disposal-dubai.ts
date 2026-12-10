@@ -156,6 +156,7 @@ const post: Post = {
       ul: [
         "**Metal frames and arms,** such as brass, steel, iron or aluminium, for metal recycling.",
         "**Glass and crystal,** handled as glass; see our guide to [glass and mirror disposal in Dubai](/blog/glass-and-mirror-disposal-dubai).",
+        "**Ceiling fans,** collected once an electrician has taken them down; see our guide to [ceiling fan removal in Dubai](/blog/ceiling-fan-removal-dubai).",
         "**Wiring and lamp holders,** treated as small electrical waste.",
         "**Fabric shades and plastic parts,** which usually go for general disposal.",
       ],

@@ -169,7 +169,7 @@ const post: Post = {
     },
     {
       q: "Can you take away unwanted books along with the bookcase?",
-      a: "Yes. If you have boxes of unwanted books, magazines, or paper binders, our crew can collect and transport them for responsible recycling or donation alongside your furniture removal.",
+      a: "Yes. If you have boxes of unwanted books, magazines, or paper binders, our crew can collect and transport them for responsible recycling or donation alongside your furniture removal. Our guide to [book disposal in Dubai](/blog/book-disposal-dubai) explains how to sort, donate and recycle them.",
     },
   ],
 };

@@ -1190,6 +1190,33 @@ The client confirmed **garden waste removal** and **cardboard box removal** as s
 | garden statue disposal dubai | — (not yet checked) | Commercial | `/blog/garden-fountain-and-water-feature-removal-dubai` | Live (secondary) |
 | pond removal dubai | — (not yet checked) | Commercial | `/blog/garden-fountain-and-water-feature-removal-dubai` | Live (secondary) |
 
+### Ceiling fans (added 10 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| ceiling fan removal dubai | — (not yet checked) | Info → commercial | `/blog/ceiling-fan-removal-dubai` | Live (primary) |
+| ceiling fan disposal dubai | — (not yet checked) | Commercial | `/blog/ceiling-fan-removal-dubai` | Live (secondary) |
+| outdoor fan removal dubai | — (not yet checked) | Commercial | `/blog/ceiling-fan-removal-dubai` | Live (secondary) |
+| pedestal fan disposal dubai | — (not yet checked) | Informational | `/blog/ceiling-fan-removal-dubai` | Live (secondary) |
+
+### Water tanks (added 10 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| water tank removal dubai | — (not yet checked) | Info → commercial | `/blog/water-tank-removal-dubai` | Live (primary) |
+| rooftop water tank removal dubai | — (not yet checked) | Commercial | `/blog/water-tank-removal-dubai` | Live (secondary) |
+| villa water tank replacement dubai | — (not yet checked) | Informational | `/blog/water-tank-removal-dubai` | Live (secondary) |
+| old water tank disposal dubai | — (not yet checked) | Commercial | `/blog/water-tank-removal-dubai` | Live (secondary) |
+
+### Books (added 10 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| book disposal dubai | — (not yet checked) | Info → commercial | `/blog/book-disposal-dubai` | Live (primary) |
+| donate books dubai | — (not yet checked) | Informational | `/blog/book-disposal-dubai` | Live (secondary) |
+| book recycling dubai | — (not yet checked) | Informational | `/blog/book-disposal-dubai` | Live (secondary) |
+| old textbooks disposal dubai | — (not yet checked) | Informational | `/blog/book-disposal-dubai` | Live (secondary) |
+
 ---
 
 ## 3. What to build next (in order)
