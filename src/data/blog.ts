@@ -139,6 +139,9 @@ import gardenFountainRemoval from "./posts/garden-fountain-and-water-feature-rem
 import ceilingFanRemoval from "./posts/ceiling-fan-removal-dubai";
 import waterTankRemoval from "./posts/water-tank-removal-dubai";
 import bookDisposal from "./posts/book-disposal-dubai";
+import carportRemoval from "./posts/carport-and-shade-structure-removal-dubai";
+import lawnMowerDisposal from "./posts/lawn-mower-and-garden-tool-disposal-dubai";
+import duvetDisposal from "./posts/duvet-and-pillow-disposal-dubai";
 
 export type Block =
   | { h2: string }
@@ -316,6 +319,9 @@ export const allPosts: Post[] = [
   ceilingFanRemoval,
   waterTankRemoval,
   bookDisposal,
+  carportRemoval,
+  lawnMowerDisposal,
+  duvetDisposal,
 ];
 
 /** "YYYY-MM-DD" for `now` in Dubai time. */

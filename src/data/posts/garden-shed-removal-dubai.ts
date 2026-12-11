@@ -36,7 +36,7 @@ const post: Post = {
       ],
     },
     {
-      p: "Scheduling a dedicated [villa furniture clearance](/services/villa-furniture-clearance) that includes complete garden shed dismantling ensures your outdoor areas pass landlord inspection without dispute — just as we explain in our guides on [gazebo and pergola removal](/blog/gazebo-and-pergola-removal-dubai) and [disposing of sun-damaged garden furniture](/blog/dispose-sun-damaged-garden-furniture-dubai).",
+      p: "Scheduling a dedicated [villa furniture clearance](/services/villa-furniture-clearance) that includes complete garden shed dismantling ensures your outdoor areas pass landlord inspection without dispute — just as we explain in our guides on [gazebo and pergola removal](/blog/gazebo-and-pergola-removal-dubai) and [disposing of sun-damaged garden furniture](/blog/dispose-sun-damaged-garden-furniture-dubai). Clearing the mower and tools inside the shed too? See our guide to [lawn mower disposal in Dubai](/blog/lawn-mower-and-garden-tool-disposal-dubai).",
     },
     { h2: "Common shed types in Dubai and their dismantling challenges" },
     {

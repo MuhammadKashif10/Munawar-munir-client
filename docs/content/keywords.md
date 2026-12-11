@@ -258,6 +258,9 @@ Published ✅ · Planned 🟡 (ordered by priority). Each post links to the serv
 | 136 | ceiling fan removal dubai | Ceiling Fan Removal in Dubai: Indoor, Outdoor and Pedestal Fans | Info → commercial | appliance-removal, junk-removal, furniture-removal | ✅ |
 | 137 | water tank removal dubai | Water Tank Removal in Dubai: Rooftop and Villa Water Tanks | Info → commercial | villa-furniture-clearance, junk-removal, garage-storeroom-clearance | ✅ |
 | 138 | book disposal dubai | Book Disposal in Dubai: Donate, Sell or Recycle Old Books | Info → commercial | junk-removal, cardboard-box-removal, furniture-pickup-disposal | ✅ |
+| 139 | carport removal dubai | Carport Removal in Dubai: Car Shades, Shade Sails and Canopies | Info → commercial | villa-furniture-clearance, junk-removal, garden-waste-removal | ✅ |
+| 140 | lawn mower disposal dubai | Lawn Mower Disposal in Dubai: Mowers, Trimmers and Garden Tools | Info → commercial | garden-waste-removal, garage-storeroom-clearance, junk-removal | ✅ |
+| 141 | duvet disposal dubai | Duvet Disposal in Dubai: Pillows, Bedding and Mattress Toppers | Info → commercial | mattress-removal, bed-removal, junk-removal | ✅ |
 
 **Data update (7 Oct 2026):** Google Autocomplete shows the "free" + "municipality" searches are the single biggest cluster (20 of the top 100 keywords) — post 7 is the top priority. All articles are now **2,000+ words** with key takeaways and FAQs.
 

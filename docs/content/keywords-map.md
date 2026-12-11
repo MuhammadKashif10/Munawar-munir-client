@@ -1217,6 +1217,33 @@ The client confirmed **garden waste removal** and **cardboard box removal** as s
 | book recycling dubai | — (not yet checked) | Informational | `/blog/book-disposal-dubai` | Live (secondary) |
 | old textbooks disposal dubai | — (not yet checked) | Informational | `/blog/book-disposal-dubai` | Live (secondary) |
 
+### Carports & shade structures (added 11 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| carport removal dubai | — (not yet checked) | Info → commercial | `/blog/carport-and-shade-structure-removal-dubai` | Live (primary) |
+| car shade removal dubai | — (not yet checked) | Commercial | `/blog/carport-and-shade-structure-removal-dubai` | Live (secondary) |
+| shade sail removal dubai | — (not yet checked) | Commercial | `/blog/carport-and-shade-structure-removal-dubai` | Live (secondary) |
+| car parking shade dismantling dubai | — (not yet checked) | Commercial | `/blog/carport-and-shade-structure-removal-dubai` | Live (secondary) |
+
+### Lawn mowers & garden tools (added 11 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| lawn mower disposal dubai | — (not yet checked) | Info → commercial | `/blog/lawn-mower-and-garden-tool-disposal-dubai` | Live (primary) |
+| garden tool disposal dubai | — (not yet checked) | Commercial | `/blog/lawn-mower-and-garden-tool-disposal-dubai` | Live (secondary) |
+| robotic mower disposal dubai | — (not yet checked) | Informational | `/blog/lawn-mower-and-garden-tool-disposal-dubai` | Live (secondary) |
+| old garden hose disposal dubai | — (not yet checked) | Informational | `/blog/lawn-mower-and-garden-tool-disposal-dubai` | Live (secondary) |
+
+### Duvets, pillows & bedding (added 11 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| duvet disposal dubai | — (not yet checked) | Info → commercial | `/blog/duvet-and-pillow-disposal-dubai` | Live (primary) |
+| pillow disposal dubai | — (not yet checked) | Informational | `/blog/duvet-and-pillow-disposal-dubai` | Live (secondary) |
+| donate bedding dubai | — (not yet checked) | Informational | `/blog/duvet-and-pillow-disposal-dubai` | Live (secondary) |
+| mattress topper disposal dubai | — (not yet checked) | Commercial | `/blog/duvet-and-pillow-disposal-dubai` | Live (secondary) |
+
 ---
 
 ## 3. What to build next (in order)
