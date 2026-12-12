@@ -36,7 +36,7 @@ const post: Post = {
       ],
     },
     {
-      p: "To avoid building disputes and eliminate personal safety risks, booking an experienced [junk removal](/services/junk-removal) crew equipped with heavy-duty glass carriers is the safest and most reliable approach — particularly for oversized installations like heavy [aquarium removal](/blog/aquarium-and-fish-tank-removal-dubai) where water weight and brittle panes combine. Crystal light fittings have their own process, covered in our guide to [chandelier disposal in Dubai](/blog/chandelier-and-light-fixture-disposal-dubai).",
+      p: "To avoid building disputes and eliminate personal safety risks, booking an experienced [junk removal](/services/junk-removal) crew equipped with heavy-duty glass carriers is the safest and most reliable approach — particularly for oversized installations like heavy [aquarium removal](/blog/aquarium-and-fish-tank-removal-dubai) where water weight and brittle panes combine. Crystal light fittings have their own process, covered in our guide to [chandelier disposal in Dubai](/blog/chandelier-and-light-fixture-disposal-dubai). Glass and mirrored doors are covered in our guide to [door disposal in Dubai](/blog/old-door-disposal-dubai).",
     },
     { h2: "Understanding glass types: annealed, tempered, laminated, and mirrors" },
     {

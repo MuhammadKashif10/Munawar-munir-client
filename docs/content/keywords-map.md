@@ -1244,6 +1244,33 @@ The client confirmed **garden waste removal** and **cardboard box removal** as s
 | donate bedding dubai | — (not yet checked) | Informational | `/blog/duvet-and-pillow-disposal-dubai` | Live (secondary) |
 | mattress topper disposal dubai | — (not yet checked) | Commercial | `/blog/duvet-and-pillow-disposal-dubai` | Live (secondary) |
 
+### Satellite dishes (added 12 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| satellite dish removal dubai | — (not yet checked) | Info → commercial | `/blog/satellite-dish-removal-dubai` | Live (primary) |
+| satellite dish disposal dubai | — (not yet checked) | Commercial | `/blog/satellite-dish-removal-dubai` | Live (secondary) |
+| balcony satellite dish removal dubai | — (not yet checked) | Commercial | `/blog/satellite-dish-removal-dubai` | Live (secondary) |
+| old satellite receiver disposal dubai | — (not yet checked) | Informational | `/blog/satellite-dish-removal-dubai` | Live (secondary) |
+
+### Suitcases & luggage (added 12 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| suitcase disposal dubai | — (not yet checked) | Info → commercial | `/blog/suitcase-and-luggage-disposal-dubai` | Live (primary) |
+| old luggage disposal dubai | — (not yet checked) | Commercial | `/blog/suitcase-and-luggage-disposal-dubai` | Live (secondary) |
+| donate suitcases dubai | — (not yet checked) | Informational | `/blog/suitcase-and-luggage-disposal-dubai` | Live (secondary) |
+| suitcase repair or replace dubai | — (not yet checked) | Informational | `/blog/suitcase-and-luggage-disposal-dubai` | Live (secondary) |
+
+### Doors (added 12 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| door disposal dubai | — (not yet checked) | Info → commercial | `/blog/old-door-disposal-dubai` | Live (primary) |
+| old door removal dubai | — (not yet checked) | Commercial | `/blog/old-door-disposal-dubai` | Live (secondary) |
+| glass door disposal dubai | — (not yet checked) | Commercial | `/blog/old-door-disposal-dubai` | Live (secondary) |
+| wardrobe door disposal dubai | — (not yet checked) | Commercial | `/blog/old-door-disposal-dubai` | Live (secondary) |
+
 ---
 
 ## 3. What to build next (in order)

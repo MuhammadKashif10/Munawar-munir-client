@@ -149,7 +149,7 @@ const post: Post = {
       ],
     },
     {
-      p: "For an overview of other accepted household and electronic items, consult our practical guide on [what junk removal companies take in Dubai](/blog/what-junk-removal-companies-take-in-dubai).",
+      p: "For an overview of other accepted household and electronic items, consult our practical guide on [what junk removal companies take in Dubai](/blog/what-junk-removal-companies-take-in-dubai). If the satellite dish is going too, see our guide to [satellite dish removal in Dubai](/blog/satellite-dish-removal-dubai).",
     },
     { h2: "Building rules, freight elevators, and community access" },
     {

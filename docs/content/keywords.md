@@ -261,6 +261,9 @@ Published ✅ · Planned 🟡 (ordered by priority). Each post links to the serv
 | 139 | carport removal dubai | Carport Removal in Dubai: Car Shades, Shade Sails and Canopies | Info → commercial | villa-furniture-clearance, junk-removal, garden-waste-removal | ✅ |
 | 140 | lawn mower disposal dubai | Lawn Mower Disposal in Dubai: Mowers, Trimmers and Garden Tools | Info → commercial | garden-waste-removal, garage-storeroom-clearance, junk-removal | ✅ |
 | 141 | duvet disposal dubai | Duvet Disposal in Dubai: Pillows, Bedding and Mattress Toppers | Info → commercial | mattress-removal, bed-removal, junk-removal | ✅ |
+| 142 | satellite dish removal dubai | Satellite Dish Removal in Dubai: Balcony, Roof and Wall Dishes | Info → commercial | junk-removal, appliance-removal, villa-furniture-clearance | ✅ |
+| 143 | suitcase disposal dubai | Suitcase Disposal in Dubai: Old Luggage, Trunks and Travel Bags | Info → commercial | junk-removal, garage-storeroom-clearance, furniture-pickup-disposal | ✅ |
+| 144 | door disposal dubai | Old Door Disposal in Dubai: Interior, Glass and Wardrobe Doors | Info → commercial | junk-removal, furniture-removal, wardrobe-cabinet-removal | ✅ |
 
 **Data update (7 Oct 2026):** Google Autocomplete shows the "free" + "municipality" searches are the single biggest cluster (20 of the top 100 keywords) — post 7 is the top priority. All articles are now **2,000+ words** with key takeaways and FAQs.
 

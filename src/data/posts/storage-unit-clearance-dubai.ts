@@ -45,7 +45,7 @@ const post: Post = {
       ],
     },
     {
-      p: "If you are preparing to leave the country altogether, our guide on [leaving the UAE and what to do with your furniture](/blog/leaving-uae-what-to-do-with-furniture) covers the wider timeline for home handovers and sales.",
+      p: "If you are preparing to leave the country altogether, our guide on [leaving the UAE and what to do with your furniture](/blog/leaving-uae-what-to-do-with-furniture) covers the wider timeline for home handovers and sales. Old luggage is common in storage units too; our guide to [suitcase disposal in Dubai](/blog/suitcase-and-luggage-disposal-dubai) explains what to keep, repair or clear.",
     },
     { h2: "Your options for storage unit clearance in Dubai" },
     {
