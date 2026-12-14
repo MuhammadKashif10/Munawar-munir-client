@@ -1271,6 +1271,33 @@ The client confirmed **garden waste removal** and **cardboard box removal** as s
 | glass door disposal dubai | — (not yet checked) | Commercial | `/blog/old-door-disposal-dubai` | Live (secondary) |
 | wardrobe door disposal dubai | — (not yet checked) | Commercial | `/blog/old-door-disposal-dubai` | Live (secondary) |
 
+### Toys (added 14 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| toy disposal dubai | — (not yet checked) | Info → commercial | `/blog/toy-disposal-dubai` | Live (primary) |
+| donate toys dubai | — (not yet checked) | Informational | `/blog/toy-disposal-dubai` | Live (secondary) |
+| toy recycling dubai | — (not yet checked) | Informational | `/blog/toy-disposal-dubai` | Live (secondary) |
+| ride on car disposal dubai | — (not yet checked) | Commercial | `/blog/toy-disposal-dubai` | Live (secondary) |
+
+### Laminate & vinyl flooring (added 14 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| laminate flooring removal dubai | — (not yet checked) | Info → commercial | `/blog/laminate-flooring-removal-dubai` | Live (primary) |
+| vinyl flooring removal dubai | — (not yet checked) | Commercial | `/blog/laminate-flooring-removal-dubai` | Live (secondary) |
+| old flooring disposal dubai | — (not yet checked) | Commercial | `/blog/laminate-flooring-removal-dubai` | Live (secondary) |
+| parquet removal dubai | — (not yet checked) | Commercial | `/blog/laminate-flooring-removal-dubai` | Live (secondary) |
+
+### Golf equipment (added 14 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| golf equipment disposal dubai | — (not yet checked) | Info → commercial | `/blog/golf-equipment-disposal-dubai` | Live (primary) |
+| sell old golf clubs dubai | — (not yet checked) | Informational | `/blog/golf-equipment-disposal-dubai` | Live (secondary) |
+| golf simulator removal dubai | — (not yet checked) | Commercial | `/blog/golf-equipment-disposal-dubai` | Live (secondary) |
+| electric golf trolley disposal dubai | — (not yet checked) | Informational | `/blog/golf-equipment-disposal-dubai` | Live (secondary) |
+
 ---
 
 ## 3. What to build next (in order)

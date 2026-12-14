@@ -50,7 +50,7 @@ const post: Post = {
       ],
     },
     {
-      p: "If you are clearing infant items such as cots, bassinets or changing stations, see our dedicated guide to [baby crib and nursery furniture removal in Dubai](/blog/baby-crib-and-nursery-furniture-removal-dubai). For larger multi-tier frames, our [bunk bed and loft bed removal guide](/blog/bunk-bed-and-loft-bed-removal-dubai) covers high-frame dismantling.",
+      p: "If you are clearing infant items such as cots, bassinets or changing stations, see our dedicated guide to [baby crib and nursery furniture removal in Dubai](/blog/baby-crib-and-nursery-furniture-removal-dubai). For larger multi-tier frames, our [bunk bed and loft bed removal guide](/blog/bunk-bed-and-loft-bed-removal-dubai) covers high-frame dismantling. For the toys themselves, see our guide to [toy disposal in Dubai](/blog/toy-disposal-dubai).",
     },
     { h2: "Safety checks before giving away or donating kids' furniture" },
     {

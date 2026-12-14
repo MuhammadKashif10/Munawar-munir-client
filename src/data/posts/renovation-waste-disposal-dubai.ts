@@ -132,7 +132,7 @@ const post: Post = {
       ],
     },
     {
-      p: "For an exhaustive directory of permitted household and commercial clear-out materials, consult our comprehensive guide on [what junk removal companies take in Dubai](/blog/what-junk-removal-companies-take-in-dubai).",
+      p: "For an exhaustive directory of permitted household and commercial clear-out materials, consult our comprehensive guide on [what junk removal companies take in Dubai](/blog/what-junk-removal-companies-take-in-dubai). Replacing floors? Our guide to [laminate flooring removal in Dubai](/blog/laminate-flooring-removal-dubai) covers lifted boards and underlay.",
     },
     { h2: "Why choose TakeJunk for domestic renovation waste clearance" },
     {
