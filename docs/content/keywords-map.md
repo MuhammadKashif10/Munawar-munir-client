@@ -1298,6 +1298,33 @@ The client confirmed **garden waste removal** and **cardboard box removal** as s
 | golf simulator removal dubai | — (not yet checked) | Commercial | `/blog/golf-equipment-disposal-dubai` | Live (secondary) |
 | electric golf trolley disposal dubai | — (not yet checked) | Informational | `/blog/golf-equipment-disposal-dubai` | Live (secondary) |
 
+### Camping equipment (added 15 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| camping equipment disposal dubai | — (not yet checked) | Info → commercial | `/blog/camping-equipment-disposal-dubai` | Live (primary) |
+| old tent disposal dubai | — (not yet checked) | Commercial | `/blog/camping-equipment-disposal-dubai` | Live (secondary) |
+| camping gas canister disposal dubai | — (not yet checked) | Informational | `/blog/camping-equipment-disposal-dubai` | Live (secondary) |
+| sell camping gear dubai | — (not yet checked) | Informational | `/blog/camping-equipment-disposal-dubai` | Live (secondary) |
+
+### Toilets & sanitaryware (added 15 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| toilet removal dubai | — (not yet checked) | Info → commercial | `/blog/toilet-removal-dubai` | Live (primary) |
+| old toilet disposal dubai | — (not yet checked) | Commercial | `/blog/toilet-removal-dubai` | Live (secondary) |
+| sanitaryware disposal dubai | — (not yet checked) | Commercial | `/blog/toilet-removal-dubai` | Live (secondary) |
+| wall hung toilet removal dubai | — (not yet checked) | Commercial | `/blog/toilet-removal-dubai` | Live (secondary) |
+
+### Clothes (added 15 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| clothes disposal dubai | — (not yet checked) | Info → commercial | `/blog/clothes-disposal-dubai` | Live (primary) |
+| donate clothes dubai | — (not yet checked) | Informational | `/blog/clothes-disposal-dubai` | Live (secondary) |
+| clothes recycling dubai | — (not yet checked) | Informational | `/blog/clothes-disposal-dubai` | Live (secondary) |
+| old shoes disposal dubai | — (not yet checked) | Informational | `/blog/clothes-disposal-dubai` | Live (secondary) |
+
 ---
 
 ## 3. What to build next (in order)

@@ -148,6 +148,9 @@ import doorDisposal from "./posts/old-door-disposal-dubai";
 import toyDisposal from "./posts/toy-disposal-dubai";
 import laminateFlooringRemoval from "./posts/laminate-flooring-removal-dubai";
 import golfEquipmentDisposal from "./posts/golf-equipment-disposal-dubai";
+import campingEquipmentDisposal from "./posts/camping-equipment-disposal-dubai";
+import toiletRemoval from "./posts/toilet-removal-dubai";
+import clothesDisposal from "./posts/clothes-disposal-dubai";
 
 export type Block =
   | { h2: string }
@@ -334,6 +337,9 @@ export const allPosts: Post[] = [
   toyDisposal,
   laminateFlooringRemoval,
   golfEquipmentDisposal,
+  campingEquipmentDisposal,
+  toiletRemoval,
+  clothesDisposal,
 ];
 
 /** "YYYY-MM-DD" for `now` in Dubai time. */

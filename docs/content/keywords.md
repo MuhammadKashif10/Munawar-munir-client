@@ -267,6 +267,9 @@ Published ✅ · Planned 🟡 (ordered by priority). Each post links to the serv
 | 145 | toy disposal dubai | Toy Disposal in Dubai: Donating, Recycling and Clearing Old Toys | Info → commercial | junk-removal, furniture-pickup-disposal, garage-storeroom-clearance | ✅ |
 | 146 | laminate flooring removal dubai | Laminate Flooring Removal in Dubai: Laminate, Vinyl and Parquet | Info → commercial | junk-removal, furniture-removal, garage-storeroom-clearance | ✅ |
 | 147 | golf equipment disposal dubai | Golf Equipment Disposal in Dubai: Clubs, Bags, Trolleys and Simulators | Info → commercial | garage-storeroom-clearance, junk-removal, villa-furniture-clearance | ✅ |
+| 148 | camping equipment disposal dubai | Camping Equipment Disposal in Dubai: Tents, Chairs and Cool Boxes | Info → commercial | garage-storeroom-clearance, junk-removal, villa-furniture-clearance | ✅ |
+| 149 | toilet removal dubai | Toilet Removal in Dubai: Toilets, Basins and Bathroom Sanitaryware | Info → commercial | junk-removal, villa-furniture-clearance, furniture-removal | ✅ |
+| 150 | clothes disposal dubai | Clothes Disposal in Dubai: Donate, Recycle or Clear Old Clothes | Info → commercial | junk-removal, wardrobe-cabinet-removal, furniture-pickup-disposal | ✅ |
 
 **Data update (7 Oct 2026):** Google Autocomplete shows the "free" + "municipality" searches are the single biggest cluster (20 of the top 100 keywords) — post 7 is the top priority. All articles are now **2,000+ words** with key takeaways and FAQs.
 

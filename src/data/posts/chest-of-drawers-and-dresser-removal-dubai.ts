@@ -90,7 +90,7 @@ const post: Post = {
       ],
     },
     {
-      p: "If your bedroom move involves wider property clearances, explore our practical guidance on [villa move-out clearance checklists](/blog/villa-move-out-clearance-checklist-dubai) and [how to prepare your apartment for furniture removal](/blog/prepare-apartment-for-furniture-removal-dubai).",
+      p: "If your bedroom move involves wider property clearances, explore our practical guidance on [villa move-out clearance checklists](/blog/villa-move-out-clearance-checklist-dubai) and [how to prepare your apartment for furniture removal](/blog/prepare-apartment-for-furniture-removal-dubai). Emptying the drawers first? Our guide to [clothes disposal in Dubai](/blog/clothes-disposal-dubai) helps you sort what to keep.",
     },
     { h2: "Dubai Civil Defence and building management corridor regulations" },
     {
