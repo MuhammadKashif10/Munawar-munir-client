@@ -270,6 +270,9 @@ Published ✅ · Planned 🟡 (ordered by priority). Each post links to the serv
 | 148 | camping equipment disposal dubai | Camping Equipment Disposal in Dubai: Tents, Chairs and Cool Boxes | Info → commercial | garage-storeroom-clearance, junk-removal, villa-furniture-clearance | ✅ |
 | 149 | toilet removal dubai | Toilet Removal in Dubai: Toilets, Basins and Bathroom Sanitaryware | Info → commercial | junk-removal, villa-furniture-clearance, furniture-removal | ✅ |
 | 150 | clothes disposal dubai | Clothes Disposal in Dubai: Donate, Recycle or Clear Old Clothes | Info → commercial | junk-removal, wardrobe-cabinet-removal, furniture-pickup-disposal | ✅ |
+| 151 | picture frame disposal dubai | Picture Frame Disposal in Dubai: Artwork, Canvases and Large Prints | Info → commercial | junk-removal, luxury-furniture-removal, furniture-pickup-disposal | ✅ |
+| 152 | studio apartment clearance dubai | Studio Apartment Clearance in Dubai: A Move-Out Guide for Small Spaces | Info → commercial | furniture-removal, junk-removal, furniture-pickup-disposal | ✅ |
+| 153 | staff accommodation clearance dubai | Staff Accommodation Clearance in Dubai: Beds, Lockers and Furniture | Commercial | office-furniture-removal, mattress-removal, junk-removal | ✅ |
 
 **Data update (7 Oct 2026):** Google Autocomplete shows the "free" + "municipality" searches are the single biggest cluster (20 of the top 100 keywords) — post 7 is the top priority. All articles are now **2,000+ words** with key takeaways and FAQs.
 

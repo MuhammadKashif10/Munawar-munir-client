@@ -113,7 +113,7 @@ const post: Post = {
       ],
     },
     {
-      p: "For broader insights into sorting your belongings before a move, read our strategic breakdown on whether to [sell, donate or dispose of old furniture in Dubai](/blog/sell-donate-or-dispose-old-furniture-dubai).",
+      p: "For broader insights into sorting your belongings before a move, read our strategic breakdown on whether to [sell, donate or dispose of old furniture in Dubai](/blog/sell-donate-or-dispose-old-furniture-dubai). Hallway art and mirrors are covered in our guide to [picture frame disposal in Dubai](/blog/artwork-and-picture-frame-disposal-dubai).",
     },
     { h2: "Safely dismantling and handling delicate console tables" },
     {

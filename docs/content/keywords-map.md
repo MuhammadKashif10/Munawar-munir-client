@@ -1325,6 +1325,33 @@ The client confirmed **garden waste removal** and **cardboard box removal** as s
 | clothes recycling dubai | — (not yet checked) | Informational | `/blog/clothes-disposal-dubai` | Live (secondary) |
 | old shoes disposal dubai | — (not yet checked) | Informational | `/blog/clothes-disposal-dubai` | Live (secondary) |
 
+### Artwork & picture frames (added 16 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| picture frame disposal dubai | — (not yet checked) | Info → commercial | `/blog/artwork-and-picture-frame-disposal-dubai` | Live (primary) |
+| artwork disposal dubai | — (not yet checked) | Commercial | `/blog/artwork-and-picture-frame-disposal-dubai` | Live (secondary) |
+| sell old paintings dubai | — (not yet checked) | Informational | `/blog/artwork-and-picture-frame-disposal-dubai` | Live (secondary) |
+| canvas art disposal dubai | — (not yet checked) | Commercial | `/blog/artwork-and-picture-frame-disposal-dubai` | Live (secondary) |
+
+### Studio apartments (added 16 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| studio apartment clearance dubai | — (not yet checked) | Info → commercial | `/blog/studio-apartment-clearance-dubai` | Live (primary) |
+| studio move out dubai | — (not yet checked) | Informational | `/blog/studio-apartment-clearance-dubai` | Live (secondary) |
+| studio furniture removal dubai | — (not yet checked) | Commercial | `/blog/studio-apartment-clearance-dubai` | Live (secondary) |
+| small apartment clearance dubai | — (not yet checked) | Commercial | `/blog/studio-apartment-clearance-dubai` | Live (secondary) |
+
+### Staff accommodation (added 16 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| staff accommodation clearance dubai | — (not yet checked) | Commercial | `/blog/staff-accommodation-clearance-dubai` | Live (primary) |
+| bunk bed and locker removal dubai | — (not yet checked) | Commercial | `/blog/staff-accommodation-clearance-dubai` | Live (secondary) |
+| staff housing furniture disposal dubai | — (not yet checked) | Commercial | `/blog/staff-accommodation-clearance-dubai` | Live (secondary) |
+| bulk mattress disposal dubai | — (not yet checked) | Commercial | `/blog/staff-accommodation-clearance-dubai` | Live (secondary) |
+
 ---
 
 ## 3. What to build next (in order)

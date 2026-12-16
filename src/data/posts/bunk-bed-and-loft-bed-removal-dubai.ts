@@ -136,7 +136,7 @@ const post: Post = {
       ],
     },
     {
-      p: "Explore our comprehensive guide on [how to dismantle and dispose of a bed frame in Dubai](/blog/how-to-dismantle-and-dispose-of-a-bed-frame-in-dubai) for additional technical insights into bed structural components.",
+      p: "Explore our comprehensive guide on [how to dismantle and dispose of a bed frame in Dubai](/blog/how-to-dismantle-and-dispose-of-a-bed-frame-in-dubai) for additional technical insights into bed structural components. Clearing bunk beds and lockers from company housing? See our guide to [staff accommodation clearance in Dubai](/blog/staff-accommodation-clearance-dubai).",
     },
     { h2: "Navigating building move-out permits and service lift bookings" },
     {
