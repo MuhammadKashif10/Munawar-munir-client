@@ -273,6 +273,9 @@ Published ✅ · Planned 🟡 (ordered by priority). Each post links to the serv
 | 151 | picture frame disposal dubai | Picture Frame Disposal in Dubai: Artwork, Canvases and Large Prints | Info → commercial | junk-removal, luxury-furniture-removal, furniture-pickup-disposal | ✅ |
 | 152 | studio apartment clearance dubai | Studio Apartment Clearance in Dubai: A Move-Out Guide for Small Spaces | Info → commercial | furniture-removal, junk-removal, furniture-pickup-disposal | ✅ |
 | 153 | staff accommodation clearance dubai | Staff Accommodation Clearance in Dubai: Beds, Lockers and Furniture | Commercial | office-furniture-removal, mattress-removal, junk-removal | ✅ |
+| 154 | showroom clearance dubai | Showroom Clearance in Dubai: Display Furniture, Stands and Fit-Out | Commercial | office-furniture-removal, furniture-removal, junk-removal | ✅ |
+| 155 | previous owner furniture removal dubai | Previous Owner Furniture Removal in Dubai: Clearing a New Home | Info → commercial | furniture-removal, villa-furniture-clearance, junk-removal | ✅ |
+| 156 | roof terrace clearance dubai | Roof Terrace Clearance in Dubai: Villas, Penthouses and Townhouses | Info → commercial | villa-furniture-clearance, garden-waste-removal, junk-removal | ✅ |
 
 **Data update (7 Oct 2026):** Google Autocomplete shows the "free" + "municipality" searches are the single biggest cluster (20 of the top 100 keywords) — post 7 is the top priority. All articles are now **2,000+ words** with key takeaways and FAQs.
 

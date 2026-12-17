@@ -1352,6 +1352,33 @@ The client confirmed **garden waste removal** and **cardboard box removal** as s
 | staff housing furniture disposal dubai | — (not yet checked) | Commercial | `/blog/staff-accommodation-clearance-dubai` | Live (secondary) |
 | bulk mattress disposal dubai | — (not yet checked) | Commercial | `/blog/staff-accommodation-clearance-dubai` | Live (secondary) |
 
+### Showrooms (added 17 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| showroom clearance dubai | — (not yet checked) | Commercial | `/blog/showroom-clearance-dubai` | Live (primary) |
+| display furniture removal dubai | — (not yet checked) | Commercial | `/blog/showroom-clearance-dubai` | Live (secondary) |
+| ex-display furniture disposal dubai | — (not yet checked) | Commercial | `/blog/showroom-clearance-dubai` | Live (secondary) |
+| showroom relocation furniture dubai | — (not yet checked) | Commercial | `/blog/showroom-clearance-dubai` | Live (secondary) |
+
+### Previous owner's furniture (added 17 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| previous owner furniture removal dubai | — (not yet checked) | Info → commercial | `/blog/previous-owner-furniture-removal-dubai` | Live (primary) |
+| furniture left by previous tenant dubai | — (not yet checked) | Informational | `/blog/previous-owner-furniture-removal-dubai` | Live (secondary) |
+| clear new home before moving in dubai | — (not yet checked) | Informational | `/blog/previous-owner-furniture-removal-dubai` | Live (secondary) |
+| furnished property buyer clearance dubai | — (not yet checked) | Commercial | `/blog/previous-owner-furniture-removal-dubai` | Live (secondary) |
+
+### Roof terraces (added 17 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| roof terrace clearance dubai | — (not yet checked) | Info → commercial | `/blog/roof-terrace-clearance-dubai` | Live (primary) |
+| rooftop clearance dubai | — (not yet checked) | Commercial | `/blog/roof-terrace-clearance-dubai` | Live (secondary) |
+| penthouse terrace furniture removal dubai | — (not yet checked) | Commercial | `/blog/roof-terrace-clearance-dubai` | Live (secondary) |
+| villa roof junk removal dubai | — (not yet checked) | Commercial | `/blog/roof-terrace-clearance-dubai` | Live (secondary) |
+
 ---
 
 ## 3. What to build next (in order)

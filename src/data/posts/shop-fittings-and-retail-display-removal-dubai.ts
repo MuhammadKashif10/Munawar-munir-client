@@ -51,7 +51,7 @@ const post: Post = {
       ],
     },
     {
-      p: "If you only have a glazed showcase or two, our guide to [display cabinet and vitrine removal in Dubai](/blog/display-cabinet-and-vitrine-removal-dubai) goes into more detail on moving glass units safely.",
+      p: "If you only have a glazed showcase or two, our guide to [display cabinet and vitrine removal in Dubai](/blog/display-cabinet-and-vitrine-removal-dubai) goes into more detail on moving glass units safely. For a whole showroom, see our guide to [showroom clearance in Dubai](/blog/showroom-clearance-dubai).",
     },
     { h2: "Your options for shop fittings removal in Dubai" },
     {
