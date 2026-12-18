@@ -127,6 +127,7 @@ const post: Post = {
         "**Under-counter bar and prep fridges:** Compact stainless-steel units that fit easily through standard doors once unplugged and pulled clear of bar joinery.",
         "**Open-front grab-and-go air-curtain chillers:** Very heavy commercial retail units with wide bases and rear condenser grilles that need full corridor protection.",
         "**Outdoor villa kitchen bar fridges:** Stainless-steel weatherproof units installed in garden BBQ islands across communities such as [Arabian Ranches](/areas/arabian-ranches) and [Dubai Hills Estate](/areas/dubai-hills-estate); check that stonework or silicone around the cabinet is freed first.",
+        "**Chilled vending machines:** Heavy, top-heavy steel cabinets with glass fronts and payment hardware. Check who owns the machine first; our guide to [vending machine removal in Dubai](/blog/vending-machine-removal-dubai) explains the process.",
       ],
     },
     { h2: "Common mistakes during commercial chiller removal" },

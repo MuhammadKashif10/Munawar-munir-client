@@ -1379,6 +1379,33 @@ The client confirmed **garden waste removal** and **cardboard box removal** as s
 | penthouse terrace furniture removal dubai | — (not yet checked) | Commercial | `/blog/roof-terrace-clearance-dubai` | Live (secondary) |
 | villa roof junk removal dubai | — (not yet checked) | Commercial | `/blog/roof-terrace-clearance-dubai` | Live (secondary) |
 
+### Outdoor kitchens (added 18 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| outdoor kitchen removal dubai | — (not yet checked) | Info → commercial | `/blog/outdoor-kitchen-removal-dubai` | Live (primary) |
+| bbq island removal dubai | — (not yet checked) | Commercial | `/blog/outdoor-kitchen-removal-dubai` | Live (secondary) |
+| outdoor kitchen disposal dubai | — (not yet checked) | Commercial | `/blog/outdoor-kitchen-removal-dubai` | Live (secondary) |
+| garden kitchen dismantling dubai | — (not yet checked) | Commercial | `/blog/outdoor-kitchen-removal-dubai` | Live (secondary) |
+
+### Bedroom sets (added 18 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| bedroom set removal dubai | — (not yet checked) | Info → commercial | `/blog/bedroom-set-removal-dubai` | Live (primary) |
+| bedroom furniture disposal dubai | — (not yet checked) | Commercial | `/blog/bedroom-set-removal-dubai` | Live (secondary) |
+| bedroom clearance dubai | — (not yet checked) | Commercial | `/blog/bedroom-set-removal-dubai` | Live (secondary) |
+| old bedroom set pickup dubai | — (not yet checked) | Commercial | `/blog/bedroom-set-removal-dubai` | Live (secondary) |
+
+### Vending machines (added 18 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| vending machine removal dubai | — (not yet checked) | Commercial | `/blog/vending-machine-removal-dubai` | Live (primary) |
+| vending machine disposal dubai | — (not yet checked) | Commercial | `/blog/vending-machine-removal-dubai` | Live (secondary) |
+| coffee vending machine removal dubai | — (not yet checked) | Commercial | `/blog/vending-machine-removal-dubai` | Live (secondary) |
+| office breakout area clearance dubai | — (not yet checked) | Commercial | `/blog/vending-machine-removal-dubai` | Live (secondary) |
+
 ---
 
 ## 3. What to build next (in order)

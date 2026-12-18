@@ -276,6 +276,9 @@ Published ✅ · Planned 🟡 (ordered by priority). Each post links to the serv
 | 154 | showroom clearance dubai | Showroom Clearance in Dubai: Display Furniture, Stands and Fit-Out | Commercial | office-furniture-removal, furniture-removal, junk-removal | ✅ |
 | 155 | previous owner furniture removal dubai | Previous Owner Furniture Removal in Dubai: Clearing a New Home | Info → commercial | furniture-removal, villa-furniture-clearance, junk-removal | ✅ |
 | 156 | roof terrace clearance dubai | Roof Terrace Clearance in Dubai: Villas, Penthouses and Townhouses | Info → commercial | villa-furniture-clearance, garden-waste-removal, junk-removal | ✅ |
+| 157 | outdoor kitchen removal dubai | Outdoor Kitchen Removal in Dubai: BBQ Islands, Counters and Bars | Info → commercial | villa-furniture-clearance, junk-removal, garden-waste-removal | ✅ |
+| 158 | bedroom set removal dubai | Bedroom Set Removal in Dubai: Clearing a Whole Bedroom in One Visit | Info → commercial | bed-removal, wardrobe-cabinet-removal, mattress-removal | ✅ |
+| 159 | vending machine removal dubai | Vending Machine Removal in Dubai: Snack, Drinks and Coffee Machines | Commercial | appliance-removal, office-furniture-removal, junk-removal | ✅ |
 
 **Data update (7 Oct 2026):** Google Autocomplete shows the "free" + "municipality" searches are the single biggest cluster (20 of the top 100 keywords) — post 7 is the top priority. All articles are now **2,000+ words** with key takeaways and FAQs.
 
