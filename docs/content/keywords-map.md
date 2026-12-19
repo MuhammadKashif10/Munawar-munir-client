@@ -1406,6 +1406,24 @@ The client confirmed **garden waste removal** and **cardboard box removal** as s
 | coffee vending machine removal dubai | — (not yet checked) | Commercial | `/blog/vending-machine-removal-dubai` | Live (secondary) |
 | office breakout area clearance dubai | — (not yet checked) | Commercial | `/blog/vending-machine-removal-dubai` | Live (secondary) |
 
+### Living rooms (added 19 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| living room furniture removal dubai | — (not yet checked) | Info → commercial | `/blog/living-room-furniture-removal-dubai` | Live (primary) |
+| living room clearance dubai | — (not yet checked) | Commercial | `/blog/living-room-furniture-removal-dubai` | Live (secondary) |
+| living room furniture disposal dubai | — (not yet checked) | Commercial | `/blog/living-room-furniture-removal-dubai` | Live (secondary) |
+| replace living room furniture dubai | — (not yet checked) | Informational | `/blog/living-room-furniture-removal-dubai` | Live (secondary) |
+
+### Combining two homes (added 19 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| combining two homes dubai | — (not yet checked) | Info → commercial | `/blog/combining-two-homes-furniture-dubai` | Live (primary) |
+| duplicate furniture removal dubai | — (not yet checked) | Commercial | `/blog/combining-two-homes-furniture-dubai` | Live (secondary) |
+| moving in together furniture dubai | — (not yet checked) | Informational | `/blog/combining-two-homes-furniture-dubai` | Live (secondary) |
+| merging households dubai | — (not yet checked) | Informational | `/blog/combining-two-homes-furniture-dubai` | Live (secondary) |
+
 ---
 
 ## 3. What to build next (in order)

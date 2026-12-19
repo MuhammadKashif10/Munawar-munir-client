@@ -187,7 +187,7 @@ const post: Post = {
     },
     { h2: "Downsizing in stages before leaving the UAE" },
     {
-      p: "Some families downsize as a first step before leaving Dubai altogether: a smaller apartment for the last year, then a final move abroad. If that is your plan, avoid buying new furniture for the interim home, and keep only pieces you'd ship or can easily sell later. Our guide on [what to do with furniture when leaving the UAE](/blog/leaving-uae-what-to-do-with-furniture) covers the final step.",
+      p: "Some families downsize as a first step before leaving Dubai altogether: a smaller apartment for the last year, then a final move abroad. If that is your plan, avoid buying new furniture for the interim home, and keep only pieces you'd ship or can easily sell later. Our guide on [what to do with furniture when leaving the UAE](/blog/leaving-uae-what-to-do-with-furniture) covers the final step. If two households are becoming one, see our guide to [combining two homes in Dubai](/blog/combining-two-homes-furniture-dubai).",
     },
     { h2: "Booking a downsizing clearance in Dubai" },
     {

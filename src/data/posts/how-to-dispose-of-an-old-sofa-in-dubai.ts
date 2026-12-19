@@ -180,7 +180,7 @@ const post: Post = {
     },
     { h2: "Coordinate disposal with the new sofa delivery" },
     {
-      p: "Do not assume the delivery team will remove the old sofa. Ask the retailer what its service includes and get the answer before delivery day. If removal is separate, the safest sequence depends on your space and the building booking.",
+      p: "Do not assume the delivery team will remove the old sofa. Ask the retailer what its service includes and get the answer before delivery day. If removal is separate, the safest sequence depends on your space and the building booking. Replacing the tables and TV unit too? See our guide to [living room furniture removal in Dubai](/blog/living-room-furniture-removal-dubai).",
     },
     {
       ul: [
