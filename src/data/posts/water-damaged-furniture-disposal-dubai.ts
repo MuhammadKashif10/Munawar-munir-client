@@ -104,7 +104,7 @@ const post: Post = {
       ],
     },
     {
-      p: "For broader disposal and replacement options when items cannot be brought back, review our comprehensive overview on [how to dispose of furniture in Dubai](/blog/how-to-dispose-of-furniture-in-dubai).",
+      p: "For broader disposal and replacement options when items cannot be brought back, review our comprehensive overview on [how to dispose of furniture in Dubai](/blog/how-to-dispose-of-furniture-in-dubai). After a fire, see our guide to [fire-damaged furniture disposal in Dubai](/blog/fire-damaged-furniture-disposal-dubai).",
     },
     { h2: "Upholstered sofas, armchairs, and mattresses: biohazard considerations" },
     {

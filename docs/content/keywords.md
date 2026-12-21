@@ -281,6 +281,9 @@ Published ✅ · Planned 🟡 (ordered by priority). Each post links to the serv
 | 159 | vending machine removal dubai | Vending Machine Removal in Dubai: Snack, Drinks and Coffee Machines | Commercial | appliance-removal, office-furniture-removal, junk-removal | ✅ |
 | 160 | living room furniture removal dubai | Living Room Furniture Removal in Dubai: Clearing the Whole Room | Info → commercial | sofa-removal, furniture-removal, furniture-pickup-disposal | ✅ |
 | 161 | combining two homes dubai | Combining Two Homes in Dubai: What to Do With Duplicate Furniture | Info → commercial | furniture-removal, furniture-pickup-disposal, junk-removal | ✅ |
+| 162 | garden decking removal dubai | Garden Decking Removal in Dubai: Timber and Composite Decks | Info → commercial | garden-waste-removal, villa-furniture-clearance, junk-removal | ✅ |
+| 163 | shared flat move out dubai | Shared Flat Move-Out in Dubai: Clearing Your Room and Shared Items | Informational | furniture-removal, junk-removal, mattress-removal | ✅ |
+| 164 | fire-damaged furniture disposal dubai | Fire-Damaged Furniture Disposal in Dubai: Clearing After a Fire | Info → commercial | junk-removal, furniture-removal, villa-furniture-clearance | ✅ |
 
 **Data update (7 Oct 2026):** Google Autocomplete shows the "free" + "municipality" searches are the single biggest cluster (20 of the top 100 keywords) — post 7 is the top priority. All articles are now **2,000+ words** with key takeaways and FAQs.
 

@@ -74,7 +74,7 @@ const post: Post = {
       ],
     },
     {
-      p: "Our guide to [selling, donating or disposing of old furniture in Dubai](/blog/sell-donate-or-dispose-old-furniture-dubai) helps you decide piece by piece.",
+      p: "Our guide to [selling, donating or disposing of old furniture in Dubai](/blog/sell-donate-or-dispose-old-furniture-dubai) helps you decide piece by piece. Leaving a shared flat instead? See our guide to [shared flat move-out in Dubai](/blog/shared-flat-move-out-dubai).",
     },
     { h2: "Selling furniture quickly from a studio" },
     {

@@ -1424,6 +1424,33 @@ The client confirmed **garden waste removal** and **cardboard box removal** as s
 | moving in together furniture dubai | — (not yet checked) | Informational | `/blog/combining-two-homes-furniture-dubai` | Live (secondary) |
 | merging households dubai | — (not yet checked) | Informational | `/blog/combining-two-homes-furniture-dubai` | Live (secondary) |
 
+### Garden decking (added 21 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| garden decking removal dubai | — (not yet checked) | Info → commercial | `/blog/garden-decking-removal-dubai` | Live (primary) |
+| composite decking disposal dubai | — (not yet checked) | Commercial | `/blog/garden-decking-removal-dubai` | Live (secondary) |
+| pool deck removal dubai | — (not yet checked) | Commercial | `/blog/garden-decking-removal-dubai` | Live (secondary) |
+| old deck boards disposal dubai | — (not yet checked) | Commercial | `/blog/garden-decking-removal-dubai` | Live (secondary) |
+
+### Shared flats (added 21 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| shared flat move out dubai | — (not yet checked) | Informational | `/blog/shared-flat-move-out-dubai` | Live (primary) |
+| flatmate moving out furniture dubai | — (not yet checked) | Informational | `/blog/shared-flat-move-out-dubai` | Live (secondary) |
+| single room furniture removal dubai | — (not yet checked) | Commercial | `/blog/shared-flat-move-out-dubai` | Live (secondary) |
+| shared apartment clearance dubai | — (not yet checked) | Commercial | `/blog/shared-flat-move-out-dubai` | Live (secondary) |
+
+### Fire-damaged furniture (added 21 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| fire-damaged furniture disposal dubai | — (not yet checked) | Info → commercial | `/blog/fire-damaged-furniture-disposal-dubai` | Live (primary) |
+| smoke damaged furniture dubai | — (not yet checked) | Informational | `/blog/fire-damaged-furniture-disposal-dubai` | Live (secondary) |
+| clearance after fire dubai | — (not yet checked) | Commercial | `/blog/fire-damaged-furniture-disposal-dubai` | Live (secondary) |
+| burnt furniture removal dubai | — (not yet checked) | Commercial | `/blog/fire-damaged-furniture-disposal-dubai` | Live (secondary) |
+
 ---
 
 ## 3. What to build next (in order)
