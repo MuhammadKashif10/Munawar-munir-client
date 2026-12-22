@@ -284,6 +284,9 @@ Published ✅ · Planned 🟡 (ordered by priority). Each post links to the serv
 | 162 | garden decking removal dubai | Garden Decking Removal in Dubai: Timber and Composite Decks | Info → commercial | garden-waste-removal, villa-furniture-clearance, junk-removal | ✅ |
 | 163 | shared flat move out dubai | Shared Flat Move-Out in Dubai: Clearing Your Room and Shared Items | Informational | furniture-removal, junk-removal, mattress-removal | ✅ |
 | 164 | fire-damaged furniture disposal dubai | Fire-Damaged Furniture Disposal in Dubai: Clearing After a Fire | Info → commercial | junk-removal, furniture-removal, villa-furniture-clearance | ✅ |
+| 165 | mall kiosk removal dubai | Mall Kiosk Removal in Dubai: Retail Kiosks, Carts and Pop-Up Units | Commercial | office-furniture-removal, junk-removal, furniture-removal | ✅ |
+| 166 | termite-damaged furniture disposal dubai | Termite-Damaged Furniture Disposal in Dubai: What to Do Next | Info → commercial | junk-removal, wardrobe-cabinet-removal, furniture-removal | ✅ |
+| 167 | scrap metal disposal dubai | Scrap Metal Disposal in Dubai: Household Metal, Frames and Appliances | Info → commercial | junk-removal, appliance-removal, garage-storeroom-clearance | ✅ |
 
 **Data update (7 Oct 2026):** Google Autocomplete shows the "free" + "municipality" searches are the single biggest cluster (20 of the top 100 keywords) — post 7 is the top priority. All articles are now **2,000+ words** with key takeaways and FAQs.
 

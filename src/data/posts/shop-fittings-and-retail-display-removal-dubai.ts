@@ -192,7 +192,7 @@ const post: Post = {
       ],
     },
     {
-      p: "If the shop is part of a wider move, our guide to [office clearance in Dubai](/blog/office-clearance-checklist-dubai) is a helpful checklist for the back-office side.",
+      p: "If the shop is part of a wider move, our guide to [office clearance in Dubai](/blog/office-clearance-checklist-dubai) is a helpful checklist for the back-office side. Kiosks and carts are covered in our guide to [mall kiosk removal in Dubai](/blog/mall-kiosk-removal-dubai).",
     },
     { h2: "Planning your shop clearance" },
     {

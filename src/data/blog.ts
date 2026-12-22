@@ -165,6 +165,9 @@ import combiningTwoHomes from "./posts/combining-two-homes-furniture-dubai";
 import gardenDeckingRemoval from "./posts/garden-decking-removal-dubai";
 import sharedFlatMoveOut from "./posts/shared-flat-move-out-dubai";
 import fireDamagedFurniture from "./posts/fire-damaged-furniture-disposal-dubai";
+import mallKioskRemoval from "./posts/mall-kiosk-removal-dubai";
+import termiteDamagedFurniture from "./posts/termite-damaged-furniture-disposal-dubai";
+import scrapMetalDisposal from "./posts/scrap-metal-disposal-dubai";
 
 export type Block =
   | { h2: string }
@@ -368,6 +371,9 @@ export const allPosts: Post[] = [
   gardenDeckingRemoval,
   sharedFlatMoveOut,
   fireDamagedFurniture,
+  mallKioskRemoval,
+  termiteDamagedFurniture,
+  scrapMetalDisposal,
 ];
 
 /** "YYYY-MM-DD" for `now` in Dubai time. */

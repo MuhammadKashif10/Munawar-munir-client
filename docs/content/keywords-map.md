@@ -1451,6 +1451,33 @@ The client confirmed **garden waste removal** and **cardboard box removal** as s
 | clearance after fire dubai | — (not yet checked) | Commercial | `/blog/fire-damaged-furniture-disposal-dubai` | Live (secondary) |
 | burnt furniture removal dubai | — (not yet checked) | Commercial | `/blog/fire-damaged-furniture-disposal-dubai` | Live (secondary) |
 
+### Mall kiosks (added 22 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| mall kiosk removal dubai | — (not yet checked) | Commercial | `/blog/mall-kiosk-removal-dubai` | Live (primary) |
+| retail kiosk dismantling dubai | — (not yet checked) | Commercial | `/blog/mall-kiosk-removal-dubai` | Live (secondary) |
+| pop-up shop removal dubai | — (not yet checked) | Commercial | `/blog/mall-kiosk-removal-dubai` | Live (secondary) |
+| coffee kiosk removal dubai | — (not yet checked) | Commercial | `/blog/mall-kiosk-removal-dubai` | Live (secondary) |
+
+### Termite-damaged furniture (added 22 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| termite-damaged furniture disposal dubai | — (not yet checked) | Info → commercial | `/blog/termite-damaged-furniture-disposal-dubai` | Live (primary) |
+| termites in furniture dubai | — (not yet checked) | Informational | `/blog/termite-damaged-furniture-disposal-dubai` | Live (secondary) |
+| termite wardrobe removal dubai | — (not yet checked) | Commercial | `/blog/termite-damaged-furniture-disposal-dubai` | Live (secondary) |
+| infested wood disposal dubai | — (not yet checked) | Commercial | `/blog/termite-damaged-furniture-disposal-dubai` | Live (secondary) |
+
+### Scrap metal (added 22 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| scrap metal disposal dubai | — (not yet checked) | Info → commercial | `/blog/scrap-metal-disposal-dubai` | Live (primary) |
+| scrap metal collection dubai | — (not yet checked) | Commercial | `/blog/scrap-metal-disposal-dubai` | Live (secondary) |
+| metal furniture recycling dubai | — (not yet checked) | Commercial | `/blog/scrap-metal-disposal-dubai` | Live (secondary) |
+| household scrap metal dubai | — (not yet checked) | Informational | `/blog/scrap-metal-disposal-dubai` | Live (secondary) |
+
 ---
 
 ## 3. What to build next (in order)

@@ -182,7 +182,7 @@ const post: Post = {
       p: "For landlords and holiday-home operators, bed bugs between guests or tenants need a fast, organised response. The usual sequence is: close the unit, book pest control, remove what can't be treated, then refurnish once the unit is confirmed clear.",
     },
     {
-      p: "We can work to a key handover or a building access arrangement, and send photos once the room is clear. Our guide to [landlord furniture removal between tenants](/blog/landlord-furniture-removal-between-tenants-dubai) covers the wider turnaround process. For hazardous or chemical waste left behind after treatment, such as pesticide containers, ask the pest control company to take them away — we do not collect chemicals or other hazardous waste.",
+      p: "We can work to a key handover or a building access arrangement, and send photos once the room is clear. Our guide to [landlord furniture removal between tenants](/blog/landlord-furniture-removal-between-tenants-dubai) covers the wider turnaround process. For hazardous or chemical waste left behind after treatment, such as pesticide containers, ask the pest control company to take them away — we do not collect chemicals or other hazardous waste. Dealing with termites instead? See our guide to [termite-damaged furniture disposal in Dubai](/blog/termite-damaged-furniture-disposal-dubai).",
     },
     { h2: "Booking bed bug furniture removal in Dubai" },
     {

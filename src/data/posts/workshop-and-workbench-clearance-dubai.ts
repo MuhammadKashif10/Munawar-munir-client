@@ -212,7 +212,7 @@ const post: Post = {
       p: "In villa garages, the community may also expect driveways to be left clear and clean after the truck has loaded. For a full garage reset, our [garage and storeroom clearance](/services/garage-storeroom-clearance) team can clear the rest of the space on the same visit.",
     },
     {
-      p: "If you plan to use the space differently afterwards, for example as a home gym or storeroom, this is the moment to do it. An empty, clean floor makes it far easier to fit new shelving, flooring or lighting. Our [garage and storeroom declutter guide](/blog/garage-storeroom-declutter-guide) has ideas for keeping a cleared space organised so it doesn't fill up again within a year.",
+      p: "If you plan to use the space differently afterwards, for example as a home gym or storeroom, this is the moment to do it. An empty, clean floor makes it far easier to fit new shelving, flooring or lighting. Our [garage and storeroom declutter guide](/blog/garage-storeroom-declutter-guide) has ideas for keeping a cleared space organised so it doesn't fill up again within a year. For metal offcuts, old tools and frames, see our guide to [scrap metal disposal in Dubai](/blog/scrap-metal-disposal-dubai).",
     },
     { h2: "Booking your workshop clearance" },
     {
