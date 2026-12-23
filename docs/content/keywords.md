@@ -287,6 +287,9 @@ Published ✅ · Planned 🟡 (ordered by priority). Each post links to the serv
 | 165 | mall kiosk removal dubai | Mall Kiosk Removal in Dubai: Retail Kiosks, Carts and Pop-Up Units | Commercial | office-furniture-removal, junk-removal, furniture-removal | ✅ |
 | 166 | termite-damaged furniture disposal dubai | Termite-Damaged Furniture Disposal in Dubai: What to Do Next | Info → commercial | junk-removal, wardrobe-cabinet-removal, furniture-removal | ✅ |
 | 167 | scrap metal disposal dubai | Scrap Metal Disposal in Dubai: Household Metal, Frames and Appliances | Info → commercial | junk-removal, appliance-removal, garage-storeroom-clearance | ✅ |
+| 168 | microwave disposal dubai | Microwave Disposal in Dubai: Small Kitchen and Home Appliances | Info → commercial | appliance-removal, junk-removal, furniture-pickup-disposal | ✅ |
+| 169 | penthouse furniture removal dubai | Penthouse Furniture Removal in Dubai: Duplexes, Lifts and Terraces | Info → commercial | luxury-furniture-removal, furniture-removal, villa-furniture-clearance | ✅ |
+| 170 | kitchenware disposal dubai | Kitchenware Disposal in Dubai: Pots, Pans, Crockery and Glassware | Info → commercial | junk-removal, furniture-pickup-disposal, villa-furniture-clearance | ✅ |
 
 **Data update (7 Oct 2026):** Google Autocomplete shows the "free" + "municipality" searches are the single biggest cluster (20 of the top 100 keywords) — post 7 is the top priority. All articles are now **2,000+ words** with key takeaways and FAQs.
 

@@ -168,7 +168,7 @@ const post: Post = {
       ],
     },
     {
-      p: "Whether you need a single oven cleared or an entire villa stripped under our comprehensive [villa furniture clearance](/services/villa-furniture-clearance) service, we manage every detail from pickup to ethical recycling.",
+      p: "Whether you need a single oven cleared or an entire villa stripped under our comprehensive [villa furniture clearance](/services/villa-furniture-clearance) service, we manage every detail from pickup to ethical recycling. Clearing countertop electricals too? See our guide to [microwave and small appliance disposal in Dubai](/blog/microwave-and-small-appliance-disposal-dubai).",
     },
     { h2: "Step-by-step preparation checklist before collection day" },
     {

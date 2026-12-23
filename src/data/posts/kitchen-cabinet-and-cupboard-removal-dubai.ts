@@ -133,7 +133,7 @@ const post: Post = {
     },
     { h2: "How to prepare for a smooth kitchen cabinet pickup" },
     {
-      p: "A little preparation keeps your clearance fast and predictable. Before the crew arrives, make sure all appliances are disconnected and moved out of the way, keep the corridor from the kitchen to the front door clear of boxes, and sweep up loose nails or broken tile edges. If you are also clearing old rubble, tiles, or plasterboard from a wider kitchen refit, see our [renovation waste disposal guide](/blog/renovation-waste-disposal-dubai) so everything is grouped properly.",
+      p: "A little preparation keeps your clearance fast and predictable. Before the crew arrives, make sure all appliances are disconnected and moved out of the way, keep the corridor from the kitchen to the front door clear of boxes, and sweep up loose nails or broken tile edges. If you are emptying cupboards of old pans, plates and glassware first, see our guide to [kitchenware disposal in Dubai](/blog/kitchenware-and-crockery-disposal-dubai). If you are also clearing old rubble, tiles, or plasterboard from a wider kitchen refit, see our [renovation waste disposal guide](/blog/renovation-waste-disposal-dubai) so everything is grouped properly.",
     },
     {
       p: "When you book with TakeJunk Dubai, you can simply send photos of your kitchen cabinets on WhatsApp to get a clear, fixed price before we arrive. If you have a mix of old cupboards, a broken oven, and general household clutter, our [junk removal](/services/junk-removal) service can clear the whole lot in one trip. Ready to book? Visit our [contact page](/contact) to arrange a same-day or next-day slot.",

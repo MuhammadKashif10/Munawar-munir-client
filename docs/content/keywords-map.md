@@ -1478,6 +1478,33 @@ The client confirmed **garden waste removal** and **cardboard box removal** as s
 | metal furniture recycling dubai | — (not yet checked) | Commercial | `/blog/scrap-metal-disposal-dubai` | Live (secondary) |
 | household scrap metal dubai | — (not yet checked) | Informational | `/blog/scrap-metal-disposal-dubai` | Live (secondary) |
 
+### Microwaves & small appliances (added 23 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| microwave disposal dubai | — (not yet checked) | Info → commercial | `/blog/microwave-and-small-appliance-disposal-dubai` | Live (primary) |
+| small appliance disposal dubai | — (not yet checked) | Commercial | `/blog/microwave-and-small-appliance-disposal-dubai` | Live (secondary) |
+| coffee machine disposal dubai | — (not yet checked) | Commercial | `/blog/microwave-and-small-appliance-disposal-dubai` | Live (secondary) |
+| vacuum cleaner disposal dubai | — (not yet checked) | Commercial | `/blog/microwave-and-small-appliance-disposal-dubai` | Live (secondary) |
+
+### Penthouses & duplexes (added 23 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| penthouse furniture removal dubai | — (not yet checked) | Info → commercial | `/blog/penthouse-furniture-removal-dubai` | Live (primary) |
+| penthouse clearance dubai | — (not yet checked) | Commercial | `/blog/penthouse-furniture-removal-dubai` | Live (secondary) |
+| duplex apartment furniture removal dubai | — (not yet checked) | Commercial | `/blog/penthouse-furniture-removal-dubai` | Live (secondary) |
+| luxury penthouse movers dubai | — (not yet checked) | Commercial | `/blog/penthouse-furniture-removal-dubai` | Live (secondary) |
+
+### Kitchenware & crockery (added 23 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| kitchenware disposal dubai | — (not yet checked) | Info → commercial | `/blog/kitchenware-and-crockery-disposal-dubai` | Live (primary) |
+| pots and pans disposal dubai | — (not yet checked) | Commercial | `/blog/kitchenware-and-crockery-disposal-dubai` | Live (secondary) |
+| crockery and glassware disposal dubai | — (not yet checked) | Informational | `/blog/kitchenware-and-crockery-disposal-dubai` | Live (secondary) |
+| kitchen clearance dubai | — (not yet checked) | Commercial | `/blog/kitchenware-and-crockery-disposal-dubai` | Live (secondary) |
+
 ---
 
 ## 3. What to build next (in order)
