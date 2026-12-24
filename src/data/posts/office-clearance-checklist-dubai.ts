@@ -164,7 +164,7 @@ const post: Post = {
       ],
     },
     {
-      p: "For guidelines on preparing building spaces before moving crews arrive, see our practical advice on how to [prepare your apartment for furniture removal](/blog/prepare-apartment-for-furniture-removal-dubai), which shares identical corridor protection standards.",
+      p: "For guidelines on preparing building spaces before moving crews arrive, see our practical advice on how to [prepare your apartment for furniture removal](/blog/prepare-apartment-for-furniture-removal-dubai), which shares identical corridor protection standards. For copiers and printers, see our guide to [printer and photocopier disposal in Dubai](/blog/printer-and-photocopier-disposal-dubai).",
     },
     { h2: "Post-clearance inspection, deep cleaning, and security deposit return" },
     {

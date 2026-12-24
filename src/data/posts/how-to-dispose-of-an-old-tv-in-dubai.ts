@@ -178,7 +178,7 @@ const post: Post = {
     {
       ul: [
         "**Entertainment units and media consoles:** Heavy wooden or tempered-glass TV stands, floating shelving units, and wall display credenzas.",
-        "**Living room seating:** Disposing of worn sofas, armchairs, or recliners. Review our detailed guide on [how to dispose of an old sofa in Dubai](/blog/how-to-dispose-of-an-old-sofa-in-dubai) for step-by-step options.",
+        "**Living room seating:** Disposing of worn sofas, armchairs, or recliners. Review our detailed guide on [how to dispose of an old sofa in Dubai](/blog/how-to-dispose-of-an-old-sofa-in-dubai) for step-by-step options. Clearing a whole media room? See our guide to [home cinema room clearance in Dubai](/blog/home-cinema-room-clearance-dubai).",
         "**Bedroom furniture:** Mattresses, wardrobes, and bed frames when reorganizing guest rooms or master suites.",
         "**General storeroom decluttering:** Clearing broken luggage, cardboard packing boxes, and obsolete domestic hardware.",
       ],

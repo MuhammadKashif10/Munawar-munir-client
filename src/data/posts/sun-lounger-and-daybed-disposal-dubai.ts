@@ -146,7 +146,7 @@ const post: Post = {
       ],
     },
     {
-      p: "If you have shade structures or heavy umbrellas to remove alongside your loungers, explore our guide on [patio umbrella and parasol disposal in Dubai](/blog/patio-umbrella-and-parasol-disposal-dubai).",
+      p: "If you have shade structures or heavy umbrellas to remove alongside your loungers, explore our guide on [patio umbrella and parasol disposal in Dubai](/blog/patio-umbrella-and-parasol-disposal-dubai). Old pumps, filters and pool covers are covered in our guide to [swimming pool equipment disposal in Dubai](/blog/swimming-pool-equipment-disposal-dubai).",
     },
     { h2: "Scheduling professional poolside furniture clearance" },
     {

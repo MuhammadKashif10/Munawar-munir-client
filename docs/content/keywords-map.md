@@ -1505,6 +1505,33 @@ The client confirmed **garden waste removal** and **cardboard box removal** as s
 | crockery and glassware disposal dubai | — (not yet checked) | Informational | `/blog/kitchenware-and-crockery-disposal-dubai` | Live (secondary) |
 | kitchen clearance dubai | — (not yet checked) | Commercial | `/blog/kitchenware-and-crockery-disposal-dubai` | Live (secondary) |
 
+### Home cinema rooms (added 24 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| home cinema room clearance dubai | — (not yet checked) | Info → commercial | `/blog/home-cinema-room-clearance-dubai` | Live (primary) |
+| cinema recliner removal dubai | — (not yet checked) | Commercial | `/blog/home-cinema-room-clearance-dubai` | Live (secondary) |
+| projector screen disposal dubai | — (not yet checked) | Commercial | `/blog/home-cinema-room-clearance-dubai` | Live (secondary) |
+| media room clearance dubai | — (not yet checked) | Commercial | `/blog/home-cinema-room-clearance-dubai` | Live (secondary) |
+
+### Printers & photocopiers (added 24 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| printer and photocopier disposal dubai | — (not yet checked) | Commercial | `/blog/printer-and-photocopier-disposal-dubai` | Live (primary) |
+| office printer disposal dubai | — (not yet checked) | Commercial | `/blog/printer-and-photocopier-disposal-dubai` | Live (secondary) |
+| photocopier removal dubai | — (not yet checked) | Commercial | `/blog/printer-and-photocopier-disposal-dubai` | Live (secondary) |
+| toner cartridge disposal dubai | — (not yet checked) | Informational | `/blog/printer-and-photocopier-disposal-dubai` | Live (secondary) |
+
+### Swimming pool equipment (added 24 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| swimming pool equipment disposal dubai | — (not yet checked) | Info → commercial | `/blog/swimming-pool-equipment-disposal-dubai` | Live (primary) |
+| pool pump disposal dubai | — (not yet checked) | Commercial | `/blog/swimming-pool-equipment-disposal-dubai` | Live (secondary) |
+| sand filter disposal dubai | — (not yet checked) | Commercial | `/blog/swimming-pool-equipment-disposal-dubai` | Live (secondary) |
+| above ground pool removal dubai | — (not yet checked) | Commercial | `/blog/swimming-pool-equipment-disposal-dubai` | Live (secondary) |
+
 ---
 
 ## 3. What to build next (in order)

@@ -290,6 +290,9 @@ Published ✅ · Planned 🟡 (ordered by priority). Each post links to the serv
 | 168 | microwave disposal dubai | Microwave Disposal in Dubai: Small Kitchen and Home Appliances | Info → commercial | appliance-removal, junk-removal, furniture-pickup-disposal | ✅ |
 | 169 | penthouse furniture removal dubai | Penthouse Furniture Removal in Dubai: Duplexes, Lifts and Terraces | Info → commercial | luxury-furniture-removal, furniture-removal, villa-furniture-clearance | ✅ |
 | 170 | kitchenware disposal dubai | Kitchenware Disposal in Dubai: Pots, Pans, Crockery and Glassware | Info → commercial | junk-removal, furniture-pickup-disposal, villa-furniture-clearance | ✅ |
+| 171 | home cinema room clearance dubai | Home Cinema Room Clearance in Dubai: Recliners, Screens and Speakers | Info → commercial | furniture-removal, junk-removal, villa-furniture-clearance | ✅ |
+| 172 | printer and photocopier disposal dubai | Printer and Photocopier Disposal in Dubai: Office and Home Machines | Commercial | office-furniture-removal, junk-removal, appliance-removal | ✅ |
+| 173 | swimming pool equipment disposal dubai | Swimming Pool Equipment Disposal in Dubai: Pumps, Filters and Covers | Info → commercial | villa-furniture-clearance, junk-removal, garden-waste-removal | ✅ |
 
 **Data update (7 Oct 2026):** Google Autocomplete shows the "free" + "municipality" searches are the single biggest cluster (20 of the top 100 keywords) — post 7 is the top priority. All articles are now **2,000+ words** with key takeaways and FAQs.
 
