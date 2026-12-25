@@ -1539,7 +1539,7 @@ The client confirmed **garden waste removal** and **cardboard box removal** as s
 | laundry room clearance dubai | — (not yet checked) | Info → commercial | `/blog/laundry-room-clearance-dubai` | Live (primary) |
 | utility room clearance dubai | — (not yet checked) | Commercial | `/blog/laundry-room-clearance-dubai` | Live (secondary) |
 | ironing board disposal dubai | — (not yet checked) | Commercial | `/blog/laundry-room-clearance-dubai` | Live (secondary) |
-| vacuum cleaner disposal dubai | — (not yet checked) | Commercial | `/blog/laundry-room-clearance-dubai` | Live (secondary) |
+| clothes airer disposal dubai | — (not yet checked) | Commercial | `/blog/laundry-room-clearance-dubai` | Live (secondary) |
 
 ### Basements (added 25 December 2026)
 
