@@ -203,7 +203,7 @@ const post: Post = {
       p: "In Dubai, verified charitable organizations and community support groups frequently welcome functional white goods to assist low-income families and community accommodation centers. However, charities strictly decline appliances with electrical shorts, broken drum bearings, or missing doors, as they do not maintain repair workshops.",
     },
     {
-      p: "If your appliance is fully functional, clean, and in presentable cosmetic condition, explore our comprehensive directory on [where to donate furniture in Dubai](/blog/where-to-donate-furniture-in-dubai) to find registered charitable intake channels.",
+      p: "If your appliance is fully functional, clean, and in presentable cosmetic condition, explore our comprehensive directory on [where to donate furniture in Dubai](/blog/where-to-donate-furniture-in-dubai) to find registered charitable intake channels. Clearing the whole utility room? See our guide to [laundry room clearance in Dubai](/blog/laundry-room-clearance-dubai).",
     },
     { h2: "How to arrange hassle-free appliance collection today" },
     {

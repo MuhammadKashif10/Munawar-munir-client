@@ -194,7 +194,7 @@ const post: Post = {
       p: "Sometimes the bed is one part of clearing a whole home after a loved one has passed or moved into long-term care. That can feel overwhelming. Take it one room at a time, keep what matters, and set aside items for family and donation before anything is collected.",
     },
     {
-      p: "Our guide to [estate clearance in Dubai](/blog/estate-clearance-dubai-guide) walks through the process gently and practically, including how to sort belongings and work with landlords on handover dates.",
+      p: "Our guide to [estate clearance in Dubai](/blog/estate-clearance-dubai-guide) walks through the process gently and practically, including how to sort belongings and work with landlords on handover dates. For wheelchairs, walkers and scooters, see our guide to [mobility aid disposal in Dubai](/blog/mobility-aid-disposal-dubai).",
     },
     { h2: "Booking a respectful collection" },
     {

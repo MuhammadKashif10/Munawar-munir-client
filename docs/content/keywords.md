@@ -293,6 +293,9 @@ Published ✅ · Planned 🟡 (ordered by priority). Each post links to the serv
 | 171 | home cinema room clearance dubai | Home Cinema Room Clearance in Dubai: Recliners, Screens and Speakers | Info → commercial | furniture-removal, junk-removal, villa-furniture-clearance | ✅ |
 | 172 | printer and photocopier disposal dubai | Printer and Photocopier Disposal in Dubai: Office and Home Machines | Commercial | office-furniture-removal, junk-removal, appliance-removal | ✅ |
 | 173 | swimming pool equipment disposal dubai | Swimming Pool Equipment Disposal in Dubai: Pumps, Filters and Covers | Info → commercial | villa-furniture-clearance, junk-removal, garden-waste-removal | ✅ |
+| 174 | laundry room clearance dubai | Laundry Room Clearance in Dubai: Utility Rooms, Appliances and More | Info → commercial | appliance-removal, junk-removal, garage-storeroom-clearance | ✅ |
+| 175 | basement clearance dubai | Basement Clearance in Dubai: Villa Basements, Storage and Games Rooms | Info → commercial | villa-furniture-clearance, garage-storeroom-clearance, junk-removal | ✅ |
+| 176 | mobility aid disposal dubai | Mobility Aid Disposal in Dubai: Wheelchairs, Walkers and Scooters | Info → commercial | junk-removal, furniture-removal, furniture-pickup-disposal | ✅ |
 
 **Data update (7 Oct 2026):** Google Autocomplete shows the "free" + "municipality" searches are the single biggest cluster (20 of the top 100 keywords) — post 7 is the top priority. All articles are now **2,000+ words** with key takeaways and FAQs.
 

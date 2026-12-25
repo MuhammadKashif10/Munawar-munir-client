@@ -1532,6 +1532,33 @@ The client confirmed **garden waste removal** and **cardboard box removal** as s
 | sand filter disposal dubai | — (not yet checked) | Commercial | `/blog/swimming-pool-equipment-disposal-dubai` | Live (secondary) |
 | above ground pool removal dubai | — (not yet checked) | Commercial | `/blog/swimming-pool-equipment-disposal-dubai` | Live (secondary) |
 
+### Laundry & utility rooms (added 25 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| laundry room clearance dubai | — (not yet checked) | Info → commercial | `/blog/laundry-room-clearance-dubai` | Live (primary) |
+| utility room clearance dubai | — (not yet checked) | Commercial | `/blog/laundry-room-clearance-dubai` | Live (secondary) |
+| ironing board disposal dubai | — (not yet checked) | Commercial | `/blog/laundry-room-clearance-dubai` | Live (secondary) |
+| vacuum cleaner disposal dubai | — (not yet checked) | Commercial | `/blog/laundry-room-clearance-dubai` | Live (secondary) |
+
+### Basements (added 25 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| basement clearance dubai | — (not yet checked) | Info → commercial | `/blog/basement-clearance-dubai` | Live (primary) |
+| villa basement clearance dubai | — (not yet checked) | Commercial | `/blog/basement-clearance-dubai` | Live (secondary) |
+| basement junk removal dubai | — (not yet checked) | Commercial | `/blog/basement-clearance-dubai` | Live (secondary) |
+| basement games room clearance dubai | — (not yet checked) | Commercial | `/blog/basement-clearance-dubai` | Live (secondary) |
+
+### Mobility aids (added 25 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| mobility aid disposal dubai | — (not yet checked) | Info → commercial | `/blog/mobility-aid-disposal-dubai` | Live (primary) |
+| wheelchair disposal dubai | — (not yet checked) | Commercial | `/blog/mobility-aid-disposal-dubai` | Live (secondary) |
+| mobility scooter disposal dubai | — (not yet checked) | Commercial | `/blog/mobility-aid-disposal-dubai` | Live (secondary) |
+| donate wheelchair dubai | — (not yet checked) | Informational | `/blog/mobility-aid-disposal-dubai` | Live (secondary) |
+
 ---
 
 ## 3. What to build next (in order)
