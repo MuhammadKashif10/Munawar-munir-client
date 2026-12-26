@@ -126,7 +126,7 @@ const post: Post = {
     {
       ul: [
         "**Ergonomic task chairs and executive seating:** Worn desk chairs with failing hydraulic cylinders or ripped mesh can be cleared simultaneously. Check our dedicated article on [office chair and desk chair disposal in Dubai](/blog/office-chair-and-desk-chair-disposal-dubai).",
-        "**Mobile pedestals and steel filing cabinets:** Clear redundant under-desk drawer units and heavy filing cabinets. Learn more in our [filing cabinet and office storage removal in Dubai](/blog/filing-cabinet-and-office-storage-removal-dubai) guide.",
+        "**Mobile pedestals and steel filing cabinets:** Clear redundant under-desk drawer units and heavy filing cabinets. Learn more in our [filing cabinet and office storage removal in Dubai](/blog/filing-cabinet-and-office-storage-removal-dubai) guide. Clearing the whole room? See our guide to [home office clearance in Dubai](/blog/home-office-clearance-dubai).",
         "**Bookshelves and library bookcases:** Clear matching bookcases, floating display shelves, and room dividers alongside your desk.",
         "**Commercial office furniture and meeting tables:** If clearing an executive suite or corporate facility, our dedicated [office furniture removal](/services/office-furniture-removal) team manages large-scale de-fits.",
         "**Obsolete paperwork boxes and general junk:** Clear old archive boxes, broken desk lamps, and discarded plastic accessories using our flexible [junk removal](/services/junk-removal) service.",

@@ -148,7 +148,7 @@ const post: Post = {
     },
     { h2: "Clearing a full bedroom or villa renovation" },
     {
-      p: "Wardrobe strip-outs often happen alongside bed upgrades, vanity replacements, or wider home renovations. Our crews can clear your fitted closet together with old bed frames, mattresses, [dressing tables](/blog/dressing-table-and-vanity-removal-dubai), and bagged renovation offcuts—read our [renovation waste disposal guide](/blog/renovation-waste-disposal-dubai) if you are stripping multiple rooms.",
+      p: "Wardrobe strip-outs often happen alongside bed upgrades, vanity replacements, or wider home renovations. Our crews can clear your fitted closet together with old bed frames, mattresses, [dressing tables](/blog/dressing-table-and-vanity-removal-dubai), and bagged renovation offcuts—read our [renovation waste disposal guide](/blog/renovation-waste-disposal-dubai) if you are stripping multiple rooms. For freestanding systems and dressing rooms, see our guide to [walk-in closet clearance in Dubai](/blog/walk-in-closet-clearance-dubai).",
     },
     {
       p: "For a fixed upfront price without guesswork, send clear photos of your wardrobe doors and interior bays via [our contact page](/contact) and book our [wardrobe and cabinet removal](/services/wardrobe-cabinet-removal) or [villa furniture clearance](/services/villa-furniture-clearance) team.",

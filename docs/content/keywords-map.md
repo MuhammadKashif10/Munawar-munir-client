@@ -1559,6 +1559,33 @@ The client confirmed **garden waste removal** and **cardboard box removal** as s
 | mobility scooter disposal dubai | — (not yet checked) | Commercial | `/blog/mobility-aid-disposal-dubai` | Live (secondary) |
 | donate wheelchair dubai | — (not yet checked) | Informational | `/blog/mobility-aid-disposal-dubai` | Live (secondary) |
 
+### Student move-outs (added 26 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| student move out dubai | — (not yet checked) | Informational | `/blog/student-move-out-dubai` | Live (primary) |
+| student room clearance dubai | — (not yet checked) | Commercial | `/blog/student-move-out-dubai` | Live (secondary) |
+| end of term furniture disposal dubai | — (not yet checked) | Commercial | `/blog/student-move-out-dubai` | Live (secondary) |
+| graduate leaving uae furniture | — (not yet checked) | Informational | `/blog/student-move-out-dubai` | Live (secondary) |
+
+### Home offices (added 26 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| home office clearance dubai | — (not yet checked) | Info → commercial | `/blog/home-office-clearance-dubai` | Live (primary) |
+| home office furniture disposal dubai | — (not yet checked) | Commercial | `/blog/home-office-clearance-dubai` | Live (secondary) |
+| return work from home equipment dubai | — (not yet checked) | Informational | `/blog/home-office-clearance-dubai` | Live (secondary) |
+| old computer disposal dubai | — (not yet checked) | Commercial | `/blog/home-office-clearance-dubai` | Live (secondary) |
+
+### Walk-in closets (added 26 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| walk-in closet clearance dubai | — (not yet checked) | Info → commercial | `/blog/walk-in-closet-clearance-dubai` | Live (primary) |
+| dressing room clearance dubai | — (not yet checked) | Commercial | `/blog/walk-in-closet-clearance-dubai` | Live (secondary) |
+| wardrobe system removal dubai | — (not yet checked) | Commercial | `/blog/walk-in-closet-clearance-dubai` | Live (secondary) |
+| sell designer bags dubai clear out | — (not yet checked) | Informational | `/blog/walk-in-closet-clearance-dubai` | Live (secondary) |
+
 ---
 
 ## 3. What to build next (in order)

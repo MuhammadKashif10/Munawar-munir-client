@@ -177,6 +177,9 @@ import poolEquipmentDisposal from "./posts/swimming-pool-equipment-disposal-duba
 import laundryRoomClearance from "./posts/laundry-room-clearance-dubai";
 import basementClearance from "./posts/basement-clearance-dubai";
 import mobilityAidDisposal from "./posts/mobility-aid-disposal-dubai";
+import studentMoveOut from "./posts/student-move-out-dubai";
+import homeOfficeClearance from "./posts/home-office-clearance-dubai";
+import walkInClosetClearance from "./posts/walk-in-closet-clearance-dubai";
 
 export type Block =
   | { h2: string }
@@ -392,6 +395,9 @@ export const allPosts: Post[] = [
   laundryRoomClearance,
   basementClearance,
   mobilityAidDisposal,
+  studentMoveOut,
+  homeOfficeClearance,
+  walkInClosetClearance,
 ];
 
 /** "YYYY-MM-DD" for `now` in Dubai time. */

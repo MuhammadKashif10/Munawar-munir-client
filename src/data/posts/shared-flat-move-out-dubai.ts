@@ -150,7 +150,7 @@ const post: Post = {
       p: "Dubai Municipality offers a free bulky-waste collection for eligible residents. Its current [service listing](https://www.dm.gov.ae/dubai-municipality-services/) says it covers furniture and electronics, collects within three working days and doesn't include investment zones. An [earlier Municipality announcement](https://www.dm.gov.ae/dubai-municipality-promotes-waste-segregation-through-free-bulky-waste-disposal-service/) also excludes real estate development zones and free zones. Check the live listing for your address.",
     },
     {
-      p: "Our guide to [Dubai Municipality bulky waste collection](/blog/dubai-municipality-bulky-waste-collection) explains the free service in detail.",
+      p: "Our guide to [Dubai Municipality bulky waste collection](/blog/dubai-municipality-bulky-waste-collection) explains the free service in detail. Students leaving at the end of term can also use our [student move-out guide](/blog/student-move-out-dubai).",
     },
     { h2: "Booking a room or shared flat clearance" },
     {
