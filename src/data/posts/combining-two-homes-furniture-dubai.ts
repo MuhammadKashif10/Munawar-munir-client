@@ -192,7 +192,7 @@ const post: Post = {
       p: "Dubai Municipality has a free bulky-waste service. In December 2026, its [services page](https://www.dm.gov.ae/dubai-municipality-services/) says citizens can dispose of furniture and electronics within three working days, with investment zones not included. Its [2022 announcement](https://www.dm.gov.ae/dubai-municipality-promotes-waste-segregation-through-free-bulky-waste-disposal-service/) refers to residents outside real estate development zones and free zones.",
     },
     {
-      p: "Check each address separately, because one home may qualify while the other doesn't. Our guide to [Dubai Municipality bulky waste collection](/blog/dubai-municipality-bulky-waste-collection) explains how the service works and when a private pickup is more practical.",
+      p: "Check each address separately, because one home may qualify while the other doesn't. Our guide to [Dubai Municipality bulky waste collection](/blog/dubai-municipality-bulky-waste-collection) explains how the service works and when a private pickup is more practical. If the extra furniture ends up in one room, our guide to [spare room clearance in Dubai](/blog/spare-room-clearance-dubai) helps you reclaim it.",
     },
     { h2: "Mistakes that make it harder" },
     {

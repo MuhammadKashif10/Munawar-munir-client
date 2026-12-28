@@ -131,7 +131,7 @@ const post: Post = {
       ],
     },
     {
-      tip: "If your piano is in excellent playable condition and you simply need it moved to a new home or storage facility, learn how our team protects delicate finishes in our guide on [how professionals move luxury furniture without damage](/blog/how-to-move-luxury-furniture-without-damage).",
+      tip: "If your piano is in excellent playable condition and you simply need it moved to a new home or storage facility, learn how our team protects delicate finishes in our guide on [how professionals move luxury furniture without damage](/blog/how-to-move-luxury-furniture-without-damage). For guitars, drum kits and keyboards, see our guide to [musical instrument disposal in Dubai](/blog/musical-instrument-disposal-dubai).",
     },
     { h2: "Donation, resale, and re-homing options in Dubai" },
     {

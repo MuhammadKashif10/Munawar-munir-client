@@ -299,6 +299,9 @@ Published ✅ · Planned 🟡 (ordered by priority). Each post links to the serv
 | 177 | student move out dubai | Student Move-Out in Dubai: Clearing Your Room at the End of Term | Informational | junk-removal, furniture-removal, mattress-removal | ✅ |
 | 178 | home office clearance dubai | Home Office Clearance in Dubai: Desks, Chairs, Tech and Paperwork | Info → commercial | office-furniture-removal, furniture-removal, junk-removal | ✅ |
 | 179 | walk-in closet clearance dubai | Walk-In Closet Clearance in Dubai: Dressing Rooms and Wardrobe Systems | Info → commercial | wardrobe-cabinet-removal, junk-removal, luxury-furniture-removal | ✅ |
+| 180 | musical instrument disposal dubai | Musical Instrument Disposal in Dubai: Guitars, Drums and Keyboards | Info → commercial | junk-removal, furniture-removal, luxury-furniture-removal | ✅ |
+| 181 | spare room clearance dubai | Spare Room Clearance in Dubai: Reclaiming the Room Everyone Forgets | Info → commercial | junk-removal, furniture-removal, furniture-pickup-disposal | ✅ |
+| 182 | garden fence removal dubai | Garden Fence Removal in Dubai: Timber, Bamboo and Privacy Screens | Info → commercial | garden-waste-removal, villa-furniture-clearance, junk-removal | ✅ |
 
 **Data update (7 Oct 2026):** Google Autocomplete shows the "free" + "municipality" searches are the single biggest cluster (20 of the top 100 keywords) — post 7 is the top priority. All articles are now **2,000+ words** with key takeaways and FAQs.
 

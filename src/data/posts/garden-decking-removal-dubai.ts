@@ -155,7 +155,7 @@ const post: Post = {
       p: "Dubai Municipality offers a free bulky-waste collection for eligible residents. Its current [service listing](https://www.dm.gov.ae/dubai-municipality-services/) says it covers furniture and electronics, collects within three working days and doesn't include investment zones. An [earlier Municipality announcement](https://www.dm.gov.ae/dubai-municipality-promotes-waste-segregation-through-free-bulky-waste-disposal-service/) also excludes real estate development zones and free zones. Renovation and landscaping waste may be treated differently from household furniture, so check the live listing first.",
     },
     {
-      p: "Our guide to [Dubai Municipality bulky waste collection](/blog/dubai-municipality-bulky-waste-collection) explains the free service in detail.",
+      p: "Our guide to [Dubai Municipality bulky waste collection](/blog/dubai-municipality-bulky-waste-collection) explains the free service in detail. Replacing old screening too? See our guide to [garden fence removal in Dubai](/blog/garden-fence-removal-dubai).",
     },
     { h2: "Booking a decking clearance" },
     {

@@ -1586,6 +1586,33 @@ The client confirmed **garden waste removal** and **cardboard box removal** as s
 | wardrobe system removal dubai | — (not yet checked) | Commercial | `/blog/walk-in-closet-clearance-dubai` | Live (secondary) |
 | sell designer bags dubai clear out | — (not yet checked) | Informational | `/blog/walk-in-closet-clearance-dubai` | Live (secondary) |
 
+### Musical instruments (added 28 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| musical instrument disposal dubai | — (not yet checked) | Info → commercial | `/blog/musical-instrument-disposal-dubai` | Live (primary) |
+| guitar disposal dubai | — (not yet checked) | Commercial | `/blog/musical-instrument-disposal-dubai` | Live (secondary) |
+| drum kit disposal dubai | — (not yet checked) | Commercial | `/blog/musical-instrument-disposal-dubai` | Live (secondary) |
+| donate musical instruments dubai | — (not yet checked) | Informational | `/blog/musical-instrument-disposal-dubai` | Live (secondary) |
+
+### Spare rooms (added 28 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| spare room clearance dubai | — (not yet checked) | Info → commercial | `/blog/spare-room-clearance-dubai` | Live (primary) |
+| guest room clearance dubai | — (not yet checked) | Commercial | `/blog/spare-room-clearance-dubai` | Live (secondary) |
+| box room clearance dubai | — (not yet checked) | Commercial | `/blog/spare-room-clearance-dubai` | Live (secondary) |
+| spare bedroom declutter dubai | — (not yet checked) | Informational | `/blog/spare-room-clearance-dubai` | Live (secondary) |
+
+### Garden fences & outdoor screens (added 28 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| garden fence removal dubai | — (not yet checked) | Info → commercial | `/blog/garden-fence-removal-dubai` | Live (primary) |
+| bamboo screen removal dubai | — (not yet checked) | Commercial | `/blog/garden-fence-removal-dubai` | Live (secondary) |
+| outdoor privacy screen removal dubai | — (not yet checked) | Commercial | `/blog/garden-fence-removal-dubai` | Live (secondary) |
+| fence panel disposal dubai | — (not yet checked) | Commercial | `/blog/garden-fence-removal-dubai` | Live (secondary) |
+
 ---
 
 ## 3. What to build next (in order)
