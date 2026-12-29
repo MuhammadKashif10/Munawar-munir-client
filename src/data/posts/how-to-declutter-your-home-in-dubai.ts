@@ -156,7 +156,7 @@ const post: Post = {
     },
     { h3: "Dubai Municipality bulky waste collection" },
     {
-      p: "Dubai Municipality offers a [free bulky waste collection service](https://www.dm.gov.ae/dubai-municipality-promotes-waste-segregation-through-free-bulky-waste-disposal-service/) for household furniture and appliances. At the time of writing (December 2026), it excludes real-estate development zones and free zones, and you carry items to the collection point yourself. It works well for a few items when you have the time. Our [Dubai Municipality bulky waste guide](/blog/dubai-municipality-bulky-waste-collection) explains how it works.",
+      p: "Dubai Municipality offers a [free bulky waste collection service](https://www.dm.gov.ae/dubai-municipality-promotes-waste-segregation-through-free-bulky-waste-disposal-service/) for household furniture and appliances. At the time of writing (December 2026), it excludes real-estate development zones and free zones, and you carry items to the collection point yourself. It works well for a few items when you have the time. Our [Dubai Municipality bulky waste guide](/blog/dubai-municipality-bulky-waste-collection) explains how it works. Starting fresh in January? Follow our [New Year clear-out checklist](/blog/new-year-clear-out-dubai).",
     },
     { h3: "A private junk removal crew" },
     {

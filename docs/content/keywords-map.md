@@ -1613,6 +1613,33 @@ The client confirmed **garden waste removal** and **cardboard box removal** as s
 | outdoor privacy screen removal dubai | — (not yet checked) | Commercial | `/blog/garden-fence-removal-dubai` | Live (secondary) |
 | fence panel disposal dubai | — (not yet checked) | Commercial | `/blog/garden-fence-removal-dubai` | Live (secondary) |
 
+### New Year clear-outs (added 29 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| new year clear out dubai | — (not yet checked) | Informational | `/blog/new-year-clear-out-dubai` | Live (primary) |
+| january clear out dubai | — (not yet checked) | Informational | `/blog/new-year-clear-out-dubai` | Live (secondary) |
+| after christmas clear out dubai | — (not yet checked) | Informational | `/blog/new-year-clear-out-dubai` | Live (secondary) |
+| new year declutter checklist dubai | — (not yet checked) | Informational | `/blog/new-year-clear-out-dubai` | Live (secondary) |
+
+### Sports equipment (added 29 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| sports equipment disposal dubai | — (not yet checked) | Info → commercial | `/blog/sports-equipment-disposal-dubai` | Live (primary) |
+| basketball hoop removal dubai | — (not yet checked) | Commercial | `/blog/sports-equipment-disposal-dubai` | Live (secondary) |
+| football goal disposal dubai | — (not yet checked) | Commercial | `/blog/sports-equipment-disposal-dubai` | Live (secondary) |
+| donate sports kit dubai | — (not yet checked) | Informational | `/blog/sports-equipment-disposal-dubai` | Live (secondary) |
+
+### Electric scooters & hoverboards (added 29 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| electric scooter disposal dubai | — (not yet checked) | Info → commercial | `/blog/electric-scooter-and-hoverboard-disposal-dubai` | Live (primary) |
+| hoverboard disposal dubai | — (not yet checked) | Commercial | `/blog/electric-scooter-and-hoverboard-disposal-dubai` | Live (secondary) |
+| e-scooter battery disposal dubai | — (not yet checked) | Informational | `/blog/electric-scooter-and-hoverboard-disposal-dubai` | Live (secondary) |
+| swollen lithium battery dubai | — (not yet checked) | Informational | `/blog/electric-scooter-and-hoverboard-disposal-dubai` | Live (secondary) |
+
 ---
 
 ## 3. What to build next (in order)

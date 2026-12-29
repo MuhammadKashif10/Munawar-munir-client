@@ -167,7 +167,7 @@ const post: Post = {
       ],
     },
     {
-      p: "If you also have an exercise bike or other gym equipment to clear, see our guide to [exercise bike and elliptical removal in Dubai](/blog/exercise-bike-and-elliptical-removal-dubai). Indoor trainers are much heavier than road bikes and need a different approach.",
+      p: "If you also have an exercise bike or other gym equipment to clear, see our guide to [exercise bike and elliptical removal in Dubai](/blog/exercise-bike-and-elliptical-removal-dubai). Indoor trainers are much heavier than road bikes and need a different approach. For e-scooters and hoverboards, see our guide to [electric scooter disposal in Dubai](/blog/electric-scooter-and-hoverboard-disposal-dubai).",
     },
     { h2: "Booking a bicycle collection" },
     {

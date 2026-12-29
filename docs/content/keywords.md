@@ -302,6 +302,9 @@ Published ✅ · Planned 🟡 (ordered by priority). Each post links to the serv
 | 180 | musical instrument disposal dubai | Musical Instrument Disposal in Dubai: Guitars, Drums and Keyboards | Info → commercial | junk-removal, furniture-removal, luxury-furniture-removal | ✅ |
 | 181 | spare room clearance dubai | Spare Room Clearance in Dubai: Reclaiming the Room Everyone Forgets | Info → commercial | junk-removal, furniture-removal, furniture-pickup-disposal | ✅ |
 | 182 | garden fence removal dubai | Garden Fence Removal in Dubai: Timber, Bamboo and Privacy Screens | Info → commercial | garden-waste-removal, villa-furniture-clearance, junk-removal | ✅ |
+| 183 | new year clear out dubai | New Year Clear-Out in Dubai: A Room-by-Room January Checklist | Informational | junk-removal, furniture-pickup-disposal, garage-storeroom-clearance | ✅ |
+| 184 | sports equipment disposal dubai | Sports Equipment Disposal in Dubai: Hoops, Goals, Rackets and Kit | Info → commercial | garage-storeroom-clearance, junk-removal, villa-furniture-clearance | ✅ |
+| 185 | electric scooter disposal dubai | Electric Scooter Disposal in Dubai: Hoverboards and Batteries | Info → commercial | junk-removal, appliance-removal, garage-storeroom-clearance | ✅ |
 
 **Data update (7 Oct 2026):** Google Autocomplete shows the "free" + "municipality" searches are the single biggest cluster (20 of the top 100 keywords) — post 7 is the top priority. All articles are now **2,000+ words** with key takeaways and FAQs.
 
