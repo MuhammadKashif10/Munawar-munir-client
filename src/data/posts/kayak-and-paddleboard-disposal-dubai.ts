@@ -149,7 +149,7 @@ const post: Post = {
       p: "Dubai Municipality offers a free bulky-waste collection for eligible residents. Its current [service listing](https://www.dm.gov.ae/dubai-municipality-services/) says it covers furniture and electronics, collects within three working days and doesn't include investment zones. An [earlier Municipality announcement](https://www.dm.gov.ae/dubai-municipality-promotes-waste-segregation-through-free-bulky-waste-disposal-service/) also excludes real estate development zones and free zones. Check the live listing for your address.",
     },
     {
-      p: "If your address is eligible and you can move a kayak or board to the collection point yourself, it's worth checking. A private collection suits you better if you're in an excluded area, if the item is on a high floor or roof terrace, or if it's one part of a bigger clear-out. Our guide to [Dubai Municipality bulky waste collection](/blog/dubai-municipality-bulky-waste-collection) explains the free service in detail.",
+      p: "If your address is eligible and you can move a kayak or board to the collection point yourself, it's worth checking. A private collection suits you better if you're in an excluded area, if the item is on a high floor or roof terrace, or if it's one part of a bigger clear-out. Our guide to [Dubai Municipality bulky waste collection](/blog/dubai-municipality-bulky-waste-collection) explains the free service in detail. For cushions, mattresses and furniture from boats, see our guide to [yacht furniture removal in Dubai](/blog/yacht-furniture-removal-dubai).",
     },
     { h2: "Booking a kayak or paddleboard collection" },
     {

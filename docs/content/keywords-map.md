@@ -1640,6 +1640,33 @@ The client confirmed **garden waste removal** and **cardboard box removal** as s
 | e-scooter battery disposal dubai | — (not yet checked) | Informational | `/blog/electric-scooter-and-hoverboard-disposal-dubai` | Live (secondary) |
 | swollen lithium battery dubai | — (not yet checked) | Informational | `/blog/electric-scooter-and-hoverboard-disposal-dubai` | Live (secondary) |
 
+### Teen bedrooms (added 30 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| teen bedroom clearance dubai | — (not yet checked) | Info → commercial | `/blog/teen-bedroom-clearance-dubai` | Live (primary) |
+| teenager bedroom makeover dubai | — (not yet checked) | Informational | `/blog/teen-bedroom-clearance-dubai` | Live (secondary) |
+| cabin bed disposal dubai | — (not yet checked) | Commercial | `/blog/teen-bedroom-clearance-dubai` | Live (secondary) |
+| kids room to teen room dubai | — (not yet checked) | Informational | `/blog/teen-bedroom-clearance-dubai` | Live (secondary) |
+
+### Co-working spaces (added 30 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| coworking space clearance dubai | — (not yet checked) | Commercial | `/blog/coworking-space-clearance-dubai` | Live (primary) |
+| office phone booth removal dubai | — (not yet checked) | Commercial | `/blog/coworking-space-clearance-dubai` | Live (secondary) |
+| hot desk furniture disposal dubai | — (not yet checked) | Commercial | `/blog/coworking-space-clearance-dubai` | Live (secondary) |
+| business centre clearance dubai | — (not yet checked) | Commercial | `/blog/coworking-space-clearance-dubai` | Live (secondary) |
+
+### Yachts (added 30 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| yacht furniture removal dubai | — (not yet checked) | Commercial | `/blog/yacht-furniture-removal-dubai` | Live (primary) |
+| yacht refit clearance dubai | — (not yet checked) | Commercial | `/blog/yacht-furniture-removal-dubai` | Live (secondary) |
+| boat cushion disposal dubai | — (not yet checked) | Commercial | `/blog/yacht-furniture-removal-dubai` | Live (secondary) |
+| yacht mattress disposal dubai | — (not yet checked) | Commercial | `/blog/yacht-furniture-removal-dubai` | Live (secondary) |
+
 ---
 
 ## 3. What to build next (in order)

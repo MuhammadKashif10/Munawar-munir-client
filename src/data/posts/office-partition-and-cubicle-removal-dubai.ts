@@ -152,7 +152,7 @@ const post: Post = {
     },
     { h2: "Clearing the rest of your commercial suite at handover" },
     {
-      p: "Partition removal is usually just one part of a commercial exit. Our crews regularly clear entire offices in one coordinated visit, taking [office desks and workstations](/blog/how-to-dispose-of-office-furniture-in-dubai), ergonomic chairs, [conference tables](/blog/conference-table-and-meeting-room-furniture-removal-dubai), reception counters, filing cabinets, and kitchen breakroom appliances.",
+      p: "Partition removal is usually just one part of a commercial exit. Our crews regularly clear entire offices in one coordinated visit, taking [office desks and workstations](/blog/how-to-dispose-of-office-furniture-in-dubai), ergonomic chairs, [conference tables](/blog/conference-table-and-meeting-room-furniture-removal-dubai), reception counters, filing cabinets, and kitchen breakroom appliances. Shared workspaces are covered in our guide to [co-working space clearance in Dubai](/blog/coworking-space-clearance-dubai).",
     },
     {
       p: "If you need a fast, clean strip-out with fixed upfront pricing, send photos of your partitions and floor layout via [our contact page](/contact) and book our [office furniture removal](/services/office-furniture-removal) or [furniture removal](/services/furniture-removal) team for an evening or weekend slot.",

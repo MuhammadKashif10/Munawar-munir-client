@@ -75,7 +75,7 @@ const post: Post = {
     },
     { h3: "2. Donate to verified local charities" },
     {
-      p: "Some charities and community drives in Dubai accept clean, intact children's beds, desks and wardrobes, though many do not take used mattresses, soft toys or worn plastic play gear for hygiene reasons. Always call first to confirm what they accept. Read our guide on [where to donate furniture in Dubai](/blog/where-to-donate-furniture-in-dubai) before loading your car.",
+      p: "Some charities and community drives in Dubai accept clean, intact children's beds, desks and wardrobes, though many do not take used mattresses, soft toys or worn plastic play gear for hygiene reasons. Always call first to confirm what they accept. Read our guide on [where to donate furniture in Dubai](/blog/where-to-donate-furniture-in-dubai) before loading your car. When the room is becoming a teenager's, see our guide to [teen bedroom clearance in Dubai](/blog/teen-bedroom-clearance-dubai).",
     },
     { h3: "3. Use Dubai Municipality bulky waste collection (where eligible)" },
     {
