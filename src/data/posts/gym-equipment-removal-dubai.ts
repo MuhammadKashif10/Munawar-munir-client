@@ -180,7 +180,7 @@ const post: Post = {
       ],
     },
     {
-      p: "For more details on how collected materials are handled across local recovery facilities, explore our guide on [furniture recycling in Dubai](/blog/furniture-recycling-dubai). For hoops, goals, rackets and team kit, see our guide to [sports equipment disposal in Dubai](/blog/sports-equipment-disposal-dubai).",
+      p: "For more details on how collected materials are handled across local recovery facilities, explore our guide on [furniture recycling in Dubai](/blog/furniture-recycling-dubai). For hoops, goals, rackets and team kit, see our guide to [sports equipment disposal in Dubai](/blog/sports-equipment-disposal-dubai). Studio owners can follow our guide to [fitness studio clearance in Dubai](/blog/fitness-studio-clearance-dubai).",
     },
     { h2: "Step-by-step: what happens on removal day" },
     {

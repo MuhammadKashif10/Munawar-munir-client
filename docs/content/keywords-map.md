@@ -1667,6 +1667,33 @@ The client confirmed **garden waste removal** and **cardboard box removal** as s
 | boat cushion disposal dubai | — (not yet checked) | Commercial | `/blog/yacht-furniture-removal-dubai` | Live (secondary) |
 | yacht mattress disposal dubai | — (not yet checked) | Commercial | `/blog/yacht-furniture-removal-dubai` | Live (secondary) |
 
+### Fitness studios (added 31 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| fitness studio clearance dubai | — (not yet checked) | Commercial | `/blog/fitness-studio-clearance-dubai` | Live (primary) |
+| pilates reformer removal dubai | — (not yet checked) | Commercial | `/blog/fitness-studio-clearance-dubai` | Live (secondary) |
+| yoga studio clearance dubai | — (not yet checked) | Commercial | `/blog/fitness-studio-clearance-dubai` | Live (secondary) |
+| boutique gym closure dubai | — (not yet checked) | Commercial | `/blog/fitness-studio-clearance-dubai` | Live (secondary) |
+
+### Ramadan preparation (added 31 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| ramadan home clear out dubai | — (not yet checked) | Informational | `/blog/ramadan-home-clear-out-dubai` | Live (primary) |
+| prepare home for ramadan dubai | — (not yet checked) | Informational | `/blog/ramadan-home-clear-out-dubai` | Live (secondary) |
+| ramadan donation furniture dubai | — (not yet checked) | Informational | `/blog/ramadan-home-clear-out-dubai` | Live (secondary) |
+| iftar hosting space dubai | — (not yet checked) | Informational | `/blog/ramadan-home-clear-out-dubai` | Live (secondary) |
+
+### Tailor shops (added 31 December 2026)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| tailor shop clearance dubai | — (not yet checked) | Commercial | `/blog/tailor-shop-clearance-dubai` | Live (primary) |
+| industrial sewing machine disposal dubai | — (not yet checked) | Commercial | `/blog/tailor-shop-clearance-dubai` | Live (secondary) |
+| sewing machine disposal dubai | — (not yet checked) | Commercial | `/blog/tailor-shop-clearance-dubai` | Live (secondary) |
+| fabric stock clearance dubai | — (not yet checked) | Commercial | `/blog/tailor-shop-clearance-dubai` | Live (secondary) |
+
 ---
 
 ## 3. What to build next (in order)

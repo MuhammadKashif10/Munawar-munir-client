@@ -199,7 +199,7 @@ const post: Post = {
       ],
     },
     {
-      p: "Our article on [landlord furniture removal between tenants](/blog/landlord-furniture-removal-between-tenants-dubai) covers remote handovers in more detail.",
+      p: "Our article on [landlord furniture removal between tenants](/blog/landlord-furniture-removal-between-tenants-dubai) covers remote handovers in more detail. Preparing the majlis for guests? See our [Ramadan home clear-out guide](/blog/ramadan-home-clear-out-dubai).",
     },
     { h2: "Book a majlis clearance" },
     {
