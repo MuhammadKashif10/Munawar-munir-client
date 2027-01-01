@@ -194,7 +194,7 @@ const post: Post = {
       ],
     },
     {
-      p: "If you are refurbishing rather than closing, consider keeping the waiting-room furniture in place until the new pieces arrive. Patients then always have somewhere to sit. Our guide to [reception desk and counter removal](/blog/reception-desk-and-counter-removal-dubai) covers built-in counters in more detail.",
+      p: "If you are refurbishing rather than closing, consider keeping the waiting-room furniture in place until the new pieces arrive. Patients then always have somewhere to sit. Our guide to [reception desk and counter removal](/blog/reception-desk-and-counter-removal-dubai) covers built-in counters in more detail. Pharmacies are covered in our guide to [pharmacy clearance in Dubai](/blog/pharmacy-clearance-dubai).",
     },
     { h2: "Handing back a clinic unit to the landlord" },
     {

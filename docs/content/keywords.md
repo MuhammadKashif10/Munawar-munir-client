@@ -311,6 +311,9 @@ Published ✅ · Planned 🟡 (ordered by priority). Each post links to the serv
 | 189 | fitness studio clearance dubai | Fitness Studio Clearance in Dubai: Yoga, Pilates and Spin Studios | Commercial | office-furniture-removal, junk-removal, furniture-removal | ✅ |
 | 190 | ramadan home clear out dubai | Ramadan Home Clear-Out in Dubai: Preparing Before the Holy Month | Informational | junk-removal, furniture-pickup-disposal, furniture-removal | ✅ |
 | 191 | tailor shop clearance dubai | Tailor Shop Clearance in Dubai: Sewing Machines, Fabric and Fixtures | Commercial | office-furniture-removal, junk-removal, furniture-removal | ✅ |
+| 192 | pharmacy clearance dubai | Pharmacy Clearance in Dubai: Shelving, Counters and Shop Fittings | Commercial | office-furniture-removal, junk-removal, appliance-removal | ✅ |
+| 193 | photography studio clearance dubai | Photography Studio Clearance in Dubai: Backdrops, Lighting and Props | Commercial | office-furniture-removal, furniture-removal, junk-removal | ✅ |
+| 194 | florist shop clearance dubai | Florist Shop Clearance in Dubai: Cold Rooms, Display Stands and Stock | Commercial | office-furniture-removal, garden-waste-removal, junk-removal | ✅ |
 
 **Data update (7 Oct 2026):** Google Autocomplete shows the "free" + "municipality" searches are the single biggest cluster (20 of the top 100 keywords) — post 7 is the top priority. All articles are now **2,000+ words** with key takeaways and FAQs.
 

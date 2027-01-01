@@ -1694,6 +1694,33 @@ The client confirmed **garden waste removal** and **cardboard box removal** as s
 | sewing machine disposal dubai | — (not yet checked) | Commercial | `/blog/tailor-shop-clearance-dubai` | Live (secondary) |
 | fabric stock clearance dubai | — (not yet checked) | Commercial | `/blog/tailor-shop-clearance-dubai` | Live (secondary) |
 
+### Pharmacies (added 1 January 2027)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| pharmacy clearance dubai | — (not yet checked) | Commercial | `/blog/pharmacy-clearance-dubai` | Live (primary) |
+| pharmacy shelving removal dubai | — (not yet checked) | Commercial | `/blog/pharmacy-clearance-dubai` | Live (secondary) |
+| pharmacy fittings disposal dubai | — (not yet checked) | Commercial | `/blog/pharmacy-clearance-dubai` | Live (secondary) |
+| dispensary unit removal dubai | — (not yet checked) | Commercial | `/blog/pharmacy-clearance-dubai` | Live (secondary) |
+
+### Photography studios (added 1 January 2027)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| photography studio clearance dubai | — (not yet checked) | Commercial | `/blog/photography-studio-clearance-dubai` | Live (primary) |
+| studio props disposal dubai | — (not yet checked) | Commercial | `/blog/photography-studio-clearance-dubai` | Live (secondary) |
+| infinity cove removal dubai | — (not yet checked) | Commercial | `/blog/photography-studio-clearance-dubai` | Live (secondary) |
+| content studio clearance dubai | — (not yet checked) | Commercial | `/blog/photography-studio-clearance-dubai` | Live (secondary) |
+
+### Florist shops (added 1 January 2027)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| florist shop clearance dubai | — (not yet checked) | Commercial | `/blog/florist-shop-clearance-dubai` | Live (primary) |
+| flower shop clearance dubai | — (not yet checked) | Commercial | `/blog/florist-shop-clearance-dubai` | Live (secondary) |
+| flower fridge removal dubai | — (not yet checked) | Commercial | `/blog/florist-shop-clearance-dubai` | Live (secondary) |
+| cold room removal dubai | — (not yet checked) | Commercial | `/blog/florist-shop-clearance-dubai` | Live (secondary) |
+
 ---
 
 ## 3. What to build next (in order)

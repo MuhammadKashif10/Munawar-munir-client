@@ -150,7 +150,7 @@ const post: Post = {
       p: "International exhibitors often ship booth components into Dubai inside heavy timber crates and on Euro or heat-treated pallets. Once unpacked, those crates take up valuable back-of-house space.",
     },
     {
-      p: "Intact pallets can sometimes be passed back to logistics partners, while broken crates and custom timber offcuts should be cleared cleanly rather than dumped beside venue skip bays. See our guide to [wood waste disposal in Dubai](/blog/wood-waste-disposal-dubai) for how timber and pallets are sorted.",
+      p: "Intact pallets can sometimes be passed back to logistics partners, while broken crates and custom timber offcuts should be cleared cleanly rather than dumped beside venue skip bays. See our guide to [wood waste disposal in Dubai](/blog/wood-waste-disposal-dubai) for how timber and pallets are sorted. Studios clearing props and sets can use our guide to [photography studio clearance in Dubai](/blog/photography-studio-clearance-dubai).",
     },
     { h2: "Hazardous items to keep out of event waste" },
     {

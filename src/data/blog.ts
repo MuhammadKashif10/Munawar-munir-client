@@ -192,6 +192,9 @@ import yachtFurnitureRemoval from "./posts/yacht-furniture-removal-dubai";
 import fitnessStudioClearance from "./posts/fitness-studio-clearance-dubai";
 import ramadanHomeClearOut from "./posts/ramadan-home-clear-out-dubai";
 import tailorShopClearance from "./posts/tailor-shop-clearance-dubai";
+import pharmacyClearance from "./posts/pharmacy-clearance-dubai";
+import photographyStudioClearance from "./posts/photography-studio-clearance-dubai";
+import floristShopClearance from "./posts/florist-shop-clearance-dubai";
 
 export type Block =
   | { h2: string }
@@ -422,6 +425,9 @@ export const allPosts: Post[] = [
   fitnessStudioClearance,
   ramadanHomeClearOut,
   tailorShopClearance,
+  pharmacyClearance,
+  photographyStudioClearance,
+  floristShopClearance,
 ];
 
 /** "YYYY-MM-DD" for `now` in Dubai time. */
