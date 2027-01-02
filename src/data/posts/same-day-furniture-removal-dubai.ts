@@ -169,7 +169,7 @@ const post: Post = {
     },
     { h2: "Conclusion: solving furniture emergencies calmly and swiftly" },
     {
-      p: "Finding yourself with heavy, unwanted furniture on the day of a move or new delivery does not have to cause panic. With instant photo-based pricing, agile district dispatching, trained disassembly crews, and strict environmental sorting, professional same-day removal turns a high-stress emergency into a smooth, effortless experience. Send clear photos via WhatsApp, secure your building's service lift, and let seasoned professionals handle the heavy lifting while you focus on settling into your next home.",
+      p: "Finding yourself with heavy, unwanted furniture on the day of a move or new delivery does not have to cause panic. With instant photo-based pricing, agile district dispatching, trained disassembly crews, and strict environmental sorting, professional same-day removal turns a high-stress emergency into a smooth, effortless experience. Send clear photos via WhatsApp, secure your building's service lift, and let seasoned professionals handle the heavy lifting while you focus on settling into your next home. If you are waiting for a new sofa or bed, read how to time [old furniture removal before a new delivery](/blog/old-furniture-removal-new-delivery-dubai).",
     },
   ],
   faqs: [

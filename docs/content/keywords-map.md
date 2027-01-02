@@ -1721,6 +1721,33 @@ The client confirmed **garden waste removal** and **cardboard box removal** as s
 | flower fridge removal dubai | — (not yet checked) | Commercial | `/blog/florist-shop-clearance-dubai` | Live (secondary) |
 | cold room removal dubai | — (not yet checked) | Commercial | `/blog/florist-shop-clearance-dubai` | Live (secondary) |
 
+### Replacing old furniture (added 2 January 2027)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| old furniture removal before new delivery dubai | — (not yet checked) | Info → commercial | `/blog/old-furniture-removal-new-delivery-dubai` | Live (primary) |
+| do furniture shops take old furniture dubai | — (not yet checked) | Informational | `/blog/old-furniture-removal-new-delivery-dubai` | Live (secondary) |
+| replace old sofa with new dubai | — (not yet checked) | Informational | `/blog/old-furniture-removal-new-delivery-dubai` | Live (secondary) |
+| old mattress removal new mattress delivery dubai | — (not yet checked) | Commercial | `/blog/old-furniture-removal-new-delivery-dubai` | Live (secondary) |
+
+### Preparing a home for sale (added 2 January 2027)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| prepare home for sale dubai | — (not yet checked) | Informational | `/blog/prepare-home-for-sale-clearance-dubai` | Live (primary) |
+| declutter house before selling dubai | — (not yet checked) | Informational | `/blog/prepare-home-for-sale-clearance-dubai` | Live (secondary) |
+| clear villa before sale dubai | — (not yet checked) | Commercial | `/blog/prepare-home-for-sale-clearance-dubai` | Live (secondary) |
+| home staging furniture removal dubai | — (not yet checked) | Commercial | `/blog/prepare-home-for-sale-clearance-dubai` | Live (secondary) |
+
+### Supermarkets & grocery shops (added 2 January 2027)
+
+| Keyword | Demand | Intent | Target URL | Status |
+| --- | --- | --- | --- | --- |
+| supermarket clearance dubai | — (not yet checked) | Commercial | `/blog/supermarket-and-grocery-clearance-dubai` | Live (primary) |
+| grocery shop closing dubai | — (not yet checked) | Informational | `/blog/supermarket-and-grocery-clearance-dubai` | Live (secondary) |
+| minimart clearance dubai | — (not yet checked) | Commercial | `/blog/supermarket-and-grocery-clearance-dubai` | Live (secondary) |
+| supermarket shelving removal dubai | — (not yet checked) | Commercial | `/blog/supermarket-and-grocery-clearance-dubai` | Live (secondary) |
+
 ---
 
 ## 3. What to build next (in order)

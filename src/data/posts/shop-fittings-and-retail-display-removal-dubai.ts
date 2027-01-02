@@ -199,7 +199,7 @@ const post: Post = {
       p: "The smoothest retail clearances are booked early. Get the mall or landlord's rules, decide what to sell or keep, and arrange the electrician before the crew arrives. Then send us photos of the shop floor, stockroom and access route on WhatsApp so we can confirm a fixed price and a slot that fits your approved working hours.",
     },
     {
-      p: "Our [junk removal](/services/junk-removal) and [furniture pickup and disposal](/services/furniture-pickup-disposal) crews can take the whole unit in one visit, from the front display window to the last box in the stockroom. Use [our contact page](/contact) to book.",
+      p: "Our [junk removal](/services/junk-removal) and [furniture pickup and disposal](/services/furniture-pickup-disposal) crews can take the whole unit in one visit, from the front display window to the last box in the stockroom. Use [our contact page](/contact) to book. Grocery shops have extra steps for food and chillers, covered in our [supermarket clearance guide](/blog/supermarket-and-grocery-clearance-dubai).",
     },
   ],
   faqs: [

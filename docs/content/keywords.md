@@ -314,6 +314,9 @@ Published ✅ · Planned 🟡 (ordered by priority). Each post links to the serv
 | 192 | pharmacy clearance dubai | Pharmacy Clearance in Dubai: Shelving, Counters and Shop Fittings | Commercial | office-furniture-removal, junk-removal, appliance-removal | ✅ |
 | 193 | photography studio clearance dubai | Photography Studio Clearance in Dubai: Backdrops, Lighting and Props | Commercial | office-furniture-removal, furniture-removal, junk-removal | ✅ |
 | 194 | florist shop clearance dubai | Florist Shop Clearance in Dubai: Cold Rooms, Display Stands and Stock | Commercial | office-furniture-removal, garden-waste-removal, junk-removal | ✅ |
+| 195 | old furniture removal before new delivery dubai | Old Furniture Removal Before a New Delivery in Dubai: How to Time It | Info → commercial | furniture-removal, sofa-removal, furniture-pickup-disposal | ✅ |
+| 196 | prepare home for sale dubai | How to Prepare Your Home for Sale in Dubai: What to Clear First | Informational | villa-furniture-clearance, furniture-removal, junk-removal | ✅ |
+| 197 | supermarket clearance dubai | Supermarket Clearance in Dubai: Closing or Refitting a Grocery Shop | Commercial | office-furniture-removal, appliance-removal, cardboard-box-removal | ✅ |
 
 **Data update (7 Oct 2026):** Google Autocomplete shows the "free" + "municipality" searches are the single biggest cluster (20 of the top 100 keywords) — post 7 is the top priority. All articles are now **2,000+ words** with key takeaways and FAQs.
 
